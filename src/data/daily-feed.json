@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:54:44.507Z",
+  "generatedAt": "2026-11-29T08:47:13.844Z",
   "status": "live",
   "notices": [
     "医学健康内容仅供学习研究，不替代专业医疗建议。",
@@ -104,7 +104,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044620/",
-      "publishedAt": "2026-11-28T08:54:44.311Z",
+      "publishedAt": "2026-11-29T08:47:13.645Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -185,7 +185,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085384/",
-      "publishedAt": "2026-11-28T08:54:44.311Z",
+      "publishedAt": "2026-11-29T08:47:13.645Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -266,7 +266,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085383/",
-      "publishedAt": "2026-11-28T08:54:44.311Z",
+      "publishedAt": "2026-11-29T08:47:13.645Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -347,7 +347,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085382/",
-      "publishedAt": "2026-11-28T08:54:44.311Z",
+      "publishedAt": "2026-11-29T08:47:13.645Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -428,7 +428,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43008774/",
-      "publishedAt": "2026-11-28T08:54:44.311Z",
+      "publishedAt": "2026-11-29T08:47:13.645Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -509,7 +509,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42880333/",
-      "publishedAt": "2026-11-28T08:54:44.311Z",
+      "publishedAt": "2026-11-29T08:47:13.645Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -590,7 +590,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42971232/",
-      "publishedAt": "2026-11-28T08:54:44.311Z",
+      "publishedAt": "2026-11-29T08:47:13.645Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -671,7 +671,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42971231/",
-      "publishedAt": "2026-11-28T08:54:44.311Z",
+      "publishedAt": "2026-11-29T08:47:13.645Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -752,7 +752,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42843391/",
-      "publishedAt": "2026-11-28T08:54:44.311Z",
+      "publishedAt": "2026-11-29T08:47:13.645Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -833,7 +833,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43014336/",
-      "publishedAt": "2026-11-28T08:54:44.311Z",
+      "publishedAt": "2026-11-29T08:47:13.645Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -914,7 +914,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43014335/",
-      "publishedAt": "2026-11-28T08:54:44.311Z",
+      "publishedAt": "2026-11-29T08:47:13.645Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -973,6 +973,156 @@
         "imageUrl": "/visuals/health.svg",
         "altZh": "医学健康频道动态视觉图",
         "altEn": "Medical Health animated visual"
+      },
+      "highlight": true
+    },
+    {
+      "id": "literature-literary-hub-0-lit-hub-weekly-november-23-27-2026",
+      "channel": "literature",
+      "type": "essay",
+      "title": "文学观察: Lit Hub Weekly: November 23 – 27, 2026",
+      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "titleZh": "文学观察: Lit Hub Weekly: November 23 – 27, 2026",
+      "titleEn": "Lit Hub Weekly: November 23 – 27, 2026",
+      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "summaryEn": "“Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of...",
+      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
+      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
+      "source": "Literary Hub",
+      "sourceName": "Literary Hub",
+      "sourceUrl": "https://lithub.com/feed/",
+      "sourceChannel": "literature",
+      "fetchMethod": "RSS",
+      "foundAt": "https://lithub.com/feed/",
+      "url": "https://lithub.com/lit-hub-weekly-november-23-27-2026/",
+      "publishedAt": "2026-11-28T11:30:32.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "批评"
+      ],
+      "tagsZh": [
+        "批评"
+      ],
+      "tagsEn": [
+        "criticism"
+      ],
+      "credibility": "文学文化来源",
+      "credibilityZh": "文学文化来源",
+      "credibilityEn": "Literary and cultural source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "article",
+      "studentLevel": "easy",
+      "estimatedMinutes": 8,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "expression-reading",
+      "lifeCategoryZh": "阅读表达",
+      "lifeCategoryEn": "Reading and expression",
+      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
+      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
+      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
+      "threePointsZh": [
+        "适合提升阅读、写作、表达、文化理解和文案能力。",
+        "它来自 Literary Hub，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for reading, writing, communication, culture, and copywriting.",
+        "It comes from Literary Hub, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】“Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] “Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "“Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of...",
+      "originalExcerptEn": "“Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of...",
+      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
+      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
+      "searchTextZh": "文学观察: Lit Hub Weekly: November 23 – 27, 2026 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】“Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 批评",
+      "searchTextEn": "Lit Hub Weekly: November 23 – 27, 2026 “Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] “Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. criticism",
+      "visual": {
+        "imageUrl": "/visuals/literature.svg",
+        "altZh": "文学频道动态视觉图",
+        "altEn": "Literature animated visual"
+      },
+      "highlight": true
+    },
+    {
+      "id": "ai-ted-ed-technology-0-what-happens-if-you-accidentally-eat-moldy-food-josephine-wee",
+      "channel": "ai",
+      "type": "video",
+      "title": "AI研究: What happens if you accidentally eat moldy food? - Josephine Wee",
+      "summary": "这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
+      "titleZh": "AI研究: What happens if you accidentally eat moldy food? - Josephine Wee",
+      "titleEn": "What happens if you accidentally eat moldy food? - Josephine Wee",
+      "summaryZh": "这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
+      "summaryEn": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "reasonZh": "适合先通过画面和讲解建立概念，再进入更深的阅读。",
+      "reasonEn": "A visual starting point for understanding the topic before deeper reading.",
+      "source": "TED-Ed Technology",
+      "sourceName": "TED-Ed Technology",
+      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsooa4yRKGN_zEE8iknghZA",
+      "sourceChannel": "ai",
+      "fetchMethod": "YouTube public feed",
+      "foundAt": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsooa4yRKGN_zEE8iknghZA",
+      "url": "https://www.youtube.com/watch?v=1IVlILdETAw",
+      "publishedAt": "2026-11-27T22:27:04.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "AI"
+      ],
+      "tagsZh": [
+        "AI"
+      ],
+      "tagsEn": [
+        "AI"
+      ],
+      "credibility": "公开资讯来源",
+      "credibilityZh": "公开资讯来源",
+      "credibilityEn": "Open information source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "video",
+      "studentLevel": "intro",
+      "estimatedMinutes": 12,
+      "learningActionZh": "先看视频了解概念，再打开原始链接延伸阅读。",
+      "learningActionEn": "Watch first for the concept, then use the original link to explore further.",
+      "lifeCategory": "life-health",
+      "lifeCategoryZh": "生活健康",
+      "lifeCategoryEn": "Everyday health",
+      "lifeCategoryReasonZh": "和睡眠、运动、饮食、压力管理等日常生活直接相关。",
+      "lifeCategoryReasonEn": "Connected to sleep, exercise, diet, stress, or everyday health habits.",
+      "lifeRelevanceZh": "和睡眠、运动、饮食、压力管理等日常生活直接相关。 对大专生来说，可以把它当作“数据与证据”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Connected to sleep, exercise, diet, stress, or everyday health habits. For vocational college readers, use it as practical context for data and evidence.",
+      "threePointsZh": [
+        "和睡眠、运动、饮食、压力管理等日常生活直接相关。",
+        "它来自 TED-Ed Technology，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Connected to sleep, exercise, diet, stress, or everyday health habits.",
+        "It comes from TED-Ed Technology, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】This item comes from an open AI source. Read the original for methods, data, and limitations. 你可以先记住三件事：和睡眠、运动、饮食、压力管理等日常生活直接相关。；它来自 TED-Ed Technology，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] This item comes from an open AI source. Read the original for methods, data, and limitations. First remember: Connected to sleep, exercise, diet, stress, or everyday health habits.; It comes from TED-Ed Technology, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "originalExcerptEn": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "useForZh": "适合做 AI 工具观察、课程展示、就业技能和数字素养积累。",
+      "useForEn": "Good for AI tool awareness, class presentation, employability skills, and digital literacy.",
+      "searchTextZh": "AI研究: What happens if you accidentally eat moldy food? - Josephine Wee 这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。 生活健康 和睡眠、运动、饮食、压力管理等日常生活直接相关。 和睡眠、运动、饮食、压力管理等日常生活直接相关。 对大专生来说，可以把它当作“数据与证据”相关的生活、学习或职业判断材料。 【站内导读】This item comes from an open AI source. Read the original for methods, data, and limitations. 你可以先记住三件事：和睡眠、运动、饮食、压力管理等日常生活直接相关。；它来自 TED-Ed Technology，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做 AI 工具观察、课程展示、就业技能和数字素养积累。 AI",
+      "searchTextEn": "What happens if you accidentally eat moldy food? - Josephine Wee This item comes from an open AI source. Read the original for methods, data, and limitations. Everyday health Connected to sleep, exercise, diet, stress, or everyday health habits. Connected to sleep, exercise, diet, stress, or everyday health habits. For vocational college readers, use it as practical context for data and evidence. [On-site guide] This item comes from an open AI source. Read the original for methods, data, and limitations. First remember: Connected to sleep, exercise, diet, stress, or everyday health habits.; It comes from TED-Ed Technology, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for AI tool awareness, class presentation, employability skills, and digital literacy. AI",
+      "visual": {
+        "imageUrl": "/visuals/ai.svg",
+        "altZh": "AI频道动态视觉图",
+        "altEn": "AI animated visual"
       },
       "highlight": true
     },
@@ -1202,7 +1352,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-0-what-i-m-thankful-for-literarily",
+      "id": "literature-literary-hub-1-what-i-m-thankful-for-literarily",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: What I’m thankful for, literarily.",
@@ -1283,7 +1433,7 @@
       "highlight": true
     },
     {
-      "id": "literature-literary-hub-1-lit-hub-daily-november-25-2026",
+      "id": "literature-literary-hub-2-lit-hub-daily-november-25-2026",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: Lit Hub Daily: November 25, 2026",
@@ -1355,10 +1505,10 @@
         "altZh": "文学频道动态视觉图",
         "altEn": "Literature animated visual"
       },
-      "highlight": true
+      "highlight": false
     },
     {
-      "id": "literature-literary-hub-2-gratitude-for-gloria-steinem",
+      "id": "literature-literary-hub-3-gratitude-for-gloria-steinem",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: Gratitude for Gloria Steinem",
@@ -1433,7 +1583,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-3-the-radicalization-of-eugene-v-debs-and-the-country-he-radicaliz",
+      "id": "literature-literary-hub-4-the-radicalization-of-eugene-v-debs-and-the-country-he-radicaliz",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: The Radicalization of Eugene V. Debs and the Country He Radicalized in Return",
@@ -1583,7 +1733,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-4-1918-or-2014-on-russia-s-cyclical-aggression-against-ukraine",
+      "id": "literature-literary-hub-5-1918-or-2014-on-russia-s-cyclical-aggression-against-ukraine",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: 1918 or 2014? On Russia’s Cyclical Aggression Against Ukraine",
@@ -1658,7 +1808,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-5-finding-my-way-in-the-wilderness-with-brush-and-pen",
+      "id": "literature-literary-hub-6-finding-my-way-in-the-wilderness-with-brush-and-pen",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: Finding My Way in the Wilderness with Brush and Pen",
@@ -1733,7 +1883,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-6-november-s-best-reviewed-fiction",
+      "id": "literature-literary-hub-7-november-s-best-reviewed-fiction",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: November’s Best Reviewed Fiction",
@@ -1800,81 +1950,6 @@
       "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
       "searchTextZh": "文学观察: November’s Best Reviewed Fiction 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1.... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 图书",
       "searchTextEn": "November’s Best Reviewed Fiction Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1.... Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1.... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. books",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
-      "id": "literature-literary-hub-7-november-s-best-reviewed-nonfiction",
-      "channel": "literature",
-      "type": "essay",
-      "title": "文学观察: November’s Best Reviewed Nonfiction",
-      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: November’s Best Reviewed Nonfiction",
-      "titleEn": "November’s Best Reviewed Nonfiction",
-      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "Hermione Lee’s Anita Brookner: Life and Art, James Gleick’s The Telephone, and Gerald Martin’s Mario Vargas Llosa: A Life all feature among the best reviewed nonfiction titles of the month. Brought to you by Book Marks,...",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Literary Hub",
-      "sourceName": "Literary Hub",
-      "sourceUrl": "https://lithub.com/feed/",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://lithub.com/feed/",
-      "url": "https://lithub.com/novembers-best-reviewed-nonfiction-2026/",
-      "publishedAt": "2026-11-25T08:15:39.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "图书"
-      ],
-      "tagsZh": [
-        "图书"
-      ],
-      "tagsEn": [
-        "books"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "expression-reading",
-      "lifeCategoryZh": "阅读表达",
-      "lifeCategoryEn": "Reading and expression",
-      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
-      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
-      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合提升阅读、写作、表达、文化理解和文案能力。",
-        "它来自 Literary Hub，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for reading, writing, communication, culture, and copywriting.",
-        "It comes from Literary Hub, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】Hermione Lee’s Anita Brookner: Life and Art, James Gleick’s The Telephone, and Gerald Martin’s Mario Vargas Llosa: A Life all feature among the best reviewed nonfiction titles of the month. Brought to you by Book Marks,... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] Hermione Lee’s Anita Brookner: Life and Art, James Gleick’s The Telephone, and Gerald Martin’s Mario Vargas Llosa: A Life all feature among the best reviewed nonfiction titles of the month. Brought to you by Book Marks,... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "Hermione Lee’s Anita Brookner: Life and Art, James Gleick’s The Telephone, and Gerald Martin’s Mario Vargas Llosa: A Life all feature among the best reviewed nonfiction titles of the month. Brought to you by Book Marks,...",
-      "originalExcerptEn": "Hermione Lee’s Anita Brookner: Life and Art, James Gleick’s The Telephone, and Gerald Martin’s Mario Vargas Llosa: A Life all feature among the best reviewed nonfiction titles of the month. Brought to you by Book Marks,...",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: November’s Best Reviewed Nonfiction 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Hermione Lee’s Anita Brookner: Life and Art, James Gleick’s The Telephone, and Gerald Martin’s Mario Vargas Llosa: A Life all feature among the best reviewed nonfiction titles of the month. Brought to you by Book Marks,... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 图书",
-      "searchTextEn": "November’s Best Reviewed Nonfiction Hermione Lee’s Anita Brookner: Life and Art, James Gleick’s The Telephone, and Gerald Martin’s Mario Vargas Llosa: A Life all feature among the best reviewed nonfiction titles of the month. Brought to you by Book Marks,... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Hermione Lee’s Anita Brookner: Life and Art, James Gleick’s The Telephone, and Gerald Martin’s Mario Vargas Llosa: A Life all feature among the best reviewed nonfiction titles of the month. Brought to you by Book Marks,... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. books",
       "visual": {
         "imageUrl": "/visuals/literature.svg",
         "altZh": "文学频道动态视觉图",
@@ -1956,81 +2031,6 @@
         "altEn": "AI animated visual"
       },
       "highlight": false
-    },
-    {
-      "id": "ai-ted-ed-technology-0-what-happens-if-you-accidentally-eat-moldy-food-josephine-wee",
-      "channel": "ai",
-      "type": "video",
-      "title": "AI研究: What happens if you accidentally eat moldy food? - Josephine Wee",
-      "summary": "这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
-      "titleZh": "AI研究: What happens if you accidentally eat moldy food? - Josephine Wee",
-      "titleEn": "What happens if you accidentally eat moldy food? - Josephine Wee",
-      "summaryZh": "这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
-      "summaryEn": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
-      "reasonZh": "适合先通过画面和讲解建立概念，再进入更深的阅读。",
-      "reasonEn": "A visual starting point for understanding the topic before deeper reading.",
-      "source": "TED-Ed Technology",
-      "sourceName": "TED-Ed Technology",
-      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsooa4yRKGN_zEE8iknghZA",
-      "sourceChannel": "ai",
-      "fetchMethod": "YouTube public feed",
-      "foundAt": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsooa4yRKGN_zEE8iknghZA",
-      "url": "https://www.youtube.com/watch?v=1IVlILdETAw",
-      "publishedAt": "2026-11-24T20:46:05.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "AI"
-      ],
-      "tagsZh": [
-        "AI"
-      ],
-      "tagsEn": [
-        "AI"
-      ],
-      "credibility": "公开资讯来源",
-      "credibilityZh": "公开资讯来源",
-      "credibilityEn": "Open information source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "video",
-      "studentLevel": "intro",
-      "estimatedMinutes": 12,
-      "learningActionZh": "先看视频了解概念，再打开原始链接延伸阅读。",
-      "learningActionEn": "Watch first for the concept, then use the original link to explore further.",
-      "lifeCategory": "life-health",
-      "lifeCategoryZh": "生活健康",
-      "lifeCategoryEn": "Everyday health",
-      "lifeCategoryReasonZh": "和睡眠、运动、饮食、压力管理等日常生活直接相关。",
-      "lifeCategoryReasonEn": "Connected to sleep, exercise, diet, stress, or everyday health habits.",
-      "lifeRelevanceZh": "和睡眠、运动、饮食、压力管理等日常生活直接相关。 对大专生来说，可以把它当作“数据与证据”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Connected to sleep, exercise, diet, stress, or everyday health habits. For vocational college readers, use it as practical context for data and evidence.",
-      "threePointsZh": [
-        "和睡眠、运动、饮食、压力管理等日常生活直接相关。",
-        "它来自 TED-Ed Technology，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Connected to sleep, exercise, diet, stress, or everyday health habits.",
-        "It comes from TED-Ed Technology, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】This item comes from an open AI source. Read the original for methods, data, and limitations. 你可以先记住三件事：和睡眠、运动、饮食、压力管理等日常生活直接相关。；它来自 TED-Ed Technology，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] This item comes from an open AI source. Read the original for methods, data, and limitations. First remember: Connected to sleep, exercise, diet, stress, or everyday health habits.; It comes from TED-Ed Technology, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
-      "originalExcerptEn": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
-      "useForZh": "适合做 AI 工具观察、课程展示、就业技能和数字素养积累。",
-      "useForEn": "Good for AI tool awareness, class presentation, employability skills, and digital literacy.",
-      "searchTextZh": "AI研究: What happens if you accidentally eat moldy food? - Josephine Wee 这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。 生活健康 和睡眠、运动、饮食、压力管理等日常生活直接相关。 和睡眠、运动、饮食、压力管理等日常生活直接相关。 对大专生来说，可以把它当作“数据与证据”相关的生活、学习或职业判断材料。 【站内导读】This item comes from an open AI source. Read the original for methods, data, and limitations. 你可以先记住三件事：和睡眠、运动、饮食、压力管理等日常生活直接相关。；它来自 TED-Ed Technology，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做 AI 工具观察、课程展示、就业技能和数字素养积累。 AI",
-      "searchTextEn": "What happens if you accidentally eat moldy food? - Josephine Wee This item comes from an open AI source. Read the original for methods, data, and limitations. Everyday health Connected to sleep, exercise, diet, stress, or everyday health habits. Connected to sleep, exercise, diet, stress, or everyday health habits. For vocational college readers, use it as practical context for data and evidence. [On-site guide] This item comes from an open AI source. Read the original for methods, data, and limitations. First remember: Connected to sleep, exercise, diet, stress, or everyday health habits.; It comes from TED-Ed Technology, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for AI tool awareness, class presentation, employability skills, and digital literacy. AI",
-      "visual": {
-        "imageUrl": "/visuals/ai.svg",
-        "altZh": "AI频道动态视觉图",
-        "altEn": "AI animated visual"
-      },
-      "highlight": true
     },
     {
       "id": "ai-mit-ai-news-0-agentic-system-personalizes-physical-controls-to-help-users-dj-their-art",
@@ -2426,7 +2426,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://news.mit.edu/topic/artificial-intelligence2",
-      "publishedAt": "2026-11-28T08:54:44.507Z",
+      "publishedAt": "2026-11-29T08:47:13.843Z",
       "dateLabel": "published",
       "tags": [
         "Agent",
@@ -2507,7 +2507,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://lithub.com/",
-      "publishedAt": "2026-11-28T08:54:44.507Z",
+      "publishedAt": "2026-11-29T08:47:13.843Z",
       "dateLabel": "published",
       "tags": [
         "文学批评",
@@ -2588,7 +2588,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sleep+metabolic+mental+health",
-      "publishedAt": "2026-11-28T08:54:44.507Z",
+      "publishedAt": "2026-11-29T08:47:13.843Z",
       "dateLabel": "published",
       "tags": [
         "睡眠",
@@ -2669,7 +2669,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-11-28T08:54:44.507Z",
+      "publishedAt": "2026-11-29T08:47:13.843Z",
       "dateLabel": "published",
       "tags": [
         "AI入门",
@@ -2750,7 +2750,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-11-28T08:54:44.507Z",
+      "publishedAt": "2026-11-29T08:47:13.843Z",
       "dateLabel": "published",
       "tags": [
         "健康科普",
