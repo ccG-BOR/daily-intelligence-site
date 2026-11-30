@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:47:13.844Z",
+  "generatedAt": "2026-11-30T09:51:55.340Z",
   "status": "live",
   "notices": [
     "医学健康内容仅供学习研究，不替代专业医疗建议。",
@@ -104,7 +104,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044620/",
-      "publishedAt": "2026-11-29T08:47:13.645Z",
+      "publishedAt": "2026-11-30T09:51:54.993Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -185,7 +185,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085384/",
-      "publishedAt": "2026-11-29T08:47:13.645Z",
+      "publishedAt": "2026-11-30T09:51:54.993Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -266,7 +266,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085383/",
-      "publishedAt": "2026-11-29T08:47:13.645Z",
+      "publishedAt": "2026-11-30T09:51:54.993Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -347,7 +347,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085382/",
-      "publishedAt": "2026-11-29T08:47:13.645Z",
+      "publishedAt": "2026-11-30T09:51:54.993Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -428,7 +428,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43008774/",
-      "publishedAt": "2026-11-29T08:47:13.645Z",
+      "publishedAt": "2026-11-30T09:51:54.993Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -509,7 +509,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42880333/",
-      "publishedAt": "2026-11-29T08:47:13.645Z",
+      "publishedAt": "2026-11-30T09:51:54.993Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -590,7 +590,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42971232/",
-      "publishedAt": "2026-11-29T08:47:13.645Z",
+      "publishedAt": "2026-11-30T09:51:54.993Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -671,7 +671,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42971231/",
-      "publishedAt": "2026-11-29T08:47:13.645Z",
+      "publishedAt": "2026-11-30T09:51:54.993Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -752,7 +752,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42843391/",
-      "publishedAt": "2026-11-29T08:47:13.645Z",
+      "publishedAt": "2026-11-30T09:51:54.993Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -833,7 +833,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43014336/",
-      "publishedAt": "2026-11-29T08:47:13.645Z",
+      "publishedAt": "2026-11-30T09:51:54.993Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -914,7 +914,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43014335/",
-      "publishedAt": "2026-11-29T08:47:13.645Z",
+      "publishedAt": "2026-11-30T09:51:54.993Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -977,15 +977,15 @@
       "highlight": true
     },
     {
-      "id": "literature-literary-hub-0-lit-hub-weekly-november-23-27-2026",
+      "id": "literature-literary-hub-0-peter-bogdanovich-on-why-he-shot-the-last-picture-show-in-black-",
       "channel": "literature",
       "type": "essay",
-      "title": "文学观察: Lit Hub Weekly: November 23 – 27, 2026",
+      "title": "文学观察: Peter Bogdanovich on Why He Shot “The Last Picture Show” in Black and White",
       "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: Lit Hub Weekly: November 23 – 27, 2026",
-      "titleEn": "Lit Hub Weekly: November 23 – 27, 2026",
+      "titleZh": "文学观察: Peter Bogdanovich on Why He Shot “The Last Picture Show” in Black and White",
+      "titleEn": "Peter Bogdanovich on Why He Shot “The Last Picture Show” in Black and White",
       "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "“Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of...",
+      "summaryEn": "We moved because we wanted to get into the movies. In June of 1964, almost exactly one year before I started keeping a diary, my first wife, Polly Platt, and I moved from Manhattan to Los Angeles—to Van Nuys, to",
       "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
       "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
       "source": "Literary Hub",
@@ -994,17 +994,17 @@
       "sourceChannel": "literature",
       "fetchMethod": "RSS",
       "foundAt": "https://lithub.com/feed/",
-      "url": "https://lithub.com/lit-hub-weekly-november-23-27-2026/",
-      "publishedAt": "2026-11-28T11:30:32.000Z",
+      "url": "https://lithub.com/peter-bogdanovich-on-why-he-shot-the-last-picture-show-in-black-and-white/",
+      "publishedAt": "2026-11-30T09:00:53.000Z",
       "dateLabel": "published",
       "tags": [
-        "批评"
+        "文学"
       ],
       "tagsZh": [
-        "批评"
+        "文学"
       ],
       "tagsEn": [
-        "criticism"
+        "literature"
       ],
       "credibility": "文学文化来源",
       "credibilityZh": "文学文化来源",
@@ -1036,18 +1036,693 @@
       ],
       "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
       "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】“Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] “Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "“Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of...",
-      "originalExcerptEn": "“Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of...",
+      "readOnSiteZh": "【站内导读】We moved because we wanted to get into the movies. In June of 1964, almost exactly one year before I started keeping a diary, my first wife, Polly Platt, and I moved from Manhattan to Los Angeles—to Van Nuys, to 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] We moved because we wanted to get into the movies. In June of 1964, almost exactly one year before I started keeping a diary, my first wife, Polly Platt, and I moved from Manhattan to Los Angeles—to Van Nuys, to First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "We moved because we wanted to get into the movies. In June of 1964, almost exactly one year before I started keeping a diary, my first wife, Polly Platt, and I moved from Manhattan to Los Angeles—to Van Nuys, to",
+      "originalExcerptEn": "We moved because we wanted to get into the movies. In June of 1964, almost exactly one year before I started keeping a diary, my first wife, Polly Platt, and I moved from Manhattan to Los Angeles—to Van Nuys, to",
       "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
       "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: Lit Hub Weekly: November 23 – 27, 2026 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】“Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 批评",
-      "searchTextEn": "Lit Hub Weekly: November 23 – 27, 2026 “Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] “Hemingway’s life abroad inspired him to ponder other bodies and pleasures…even as he also clung to heteronormativity.” Harry Stecopoulos considers The Sun Also Rises at 100. | Lit Hub Criticism On the radicalization of... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. criticism",
+      "searchTextZh": "文学观察: Peter Bogdanovich on Why He Shot “The Last Picture Show” in Black and White 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】We moved because we wanted to get into the movies. In June of 1964, almost exactly one year before I started keeping a diary, my first wife, Polly Platt, and I moved from Manhattan to Los Angeles—to Van Nuys, to 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
+      "searchTextEn": "Peter Bogdanovich on Why He Shot “The Last Picture Show” in Black and White We moved because we wanted to get into the movies. In June of 1964, almost exactly one year before I started keeping a diary, my first wife, Polly Platt, and I moved from Manhattan to Los Angeles—to Van Nuys, to Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] We moved because we wanted to get into the movies. In June of 1964, almost exactly one year before I started keeping a diary, my first wife, Polly Platt, and I moved from Manhattan to Los Angeles—to Van Nuys, to First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
       "visual": {
         "imageUrl": "/visuals/literature.svg",
         "altZh": "文学频道动态视觉图",
         "altEn": "Literature animated visual"
+      },
+      "highlight": true
+    },
+    {
+      "id": "literature-open-culture-0-george-orwell-explains-how-newspeak-works-the-official-language-",
+      "channel": "literature",
+      "type": "news",
+      "title": "文学观察: George Orwell Explains How “Newspeak” Works, the Official Language of His Totalitarian Dystopia in 1984",
+      "summary": "这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "titleZh": "文学观察: George Orwell Explains How “Newspeak” Works, the Official Language of His Totalitarian Dystopia in 1984",
+      "titleEn": "George Orwell Explains How “Newspeak” Works, the Official Language of His Totalitarian Dystopia in 1984",
+      "summaryZh": "这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "summaryEn": "George Orwell’s classic dystopian novel 1984 has periodically shot back up the bestseller charts whenever “alternative facts”—the Orwellian coinage for bald-faced lying—resurfaces in public conversation. The ridiculous...",
+      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
+      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
+      "source": "Open Culture",
+      "sourceName": "Open Culture",
+      "sourceUrl": "https://www.openculture.com/feed",
+      "sourceChannel": "literature",
+      "fetchMethod": "RSS",
+      "foundAt": "https://www.openculture.com/feed",
+      "url": "https://www.openculture.com/2026/11/orwell-newspeak-1984.html",
+      "publishedAt": "2026-11-30T09:00:29.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "小说"
+      ],
+      "tagsZh": [
+        "小说"
+      ],
+      "tagsEn": [
+        "novel"
+      ],
+      "credibility": "文学文化来源",
+      "credibilityZh": "文学文化来源",
+      "credibilityEn": "Literary and cultural source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "article",
+      "studentLevel": "easy",
+      "estimatedMinutes": 8,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "study-career",
+      "lifeCategoryZh": "学习就业",
+      "lifeCategoryEn": "Study and jobs",
+      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
+      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“小说”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for novels.",
+      "threePointsZh": [
+        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+        "它来自 Open Culture，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for AI tools, study efficiency, job changes, and digital skills.",
+        "It comes from Open Culture, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】George Orwell’s classic dystopian novel 1984 has periodically shot back up the bestseller charts whenever “alternative facts”—the Orwellian coinage for bald-faced lying—resurfaces in public conversation. The ridiculous... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Open Culture，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] George Orwell’s classic dystopian novel 1984 has periodically shot back up the bestseller charts whenever “alternative facts”—the Orwellian coinage for bald-faced lying—resurfaces in public conversation. The ridiculous... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Open Culture, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "George Orwell’s classic dystopian novel 1984 has periodically shot back up the bestseller charts whenever “alternative facts”—the Orwellian coinage for bald-faced lying—resurfaces in public conversation. The ridiculous...",
+      "originalExcerptEn": "George Orwell’s classic dystopian novel 1984 has periodically shot back up the bestseller charts whenever “alternative facts”—the Orwellian coinage for bald-faced lying—resurfaces in public conversation. The ridiculous...",
+      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
+      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
+      "searchTextZh": "文学观察: George Orwell Explains How “Newspeak” Works, the Official Language of His Totalitarian Dystopia in 1984 这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“小说”相关的生活、学习或职业判断材料。 【站内导读】George Orwell’s classic dystopian novel 1984 has periodically shot back up the bestseller charts whenever “alternative facts”—the Orwellian coinage for bald-faced lying—resurfaces in public conversation. The ridiculous... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Open Culture，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 小说",
+      "searchTextEn": "George Orwell Explains How “Newspeak” Works, the Official Language of His Totalitarian Dystopia in 1984 George Orwell’s classic dystopian novel 1984 has periodically shot back up the bestseller charts whenever “alternative facts”—the Orwellian coinage for bald-faced lying—resurfaces in public conversation. The ridiculous... Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for novels. [On-site guide] George Orwell’s classic dystopian novel 1984 has periodically shot back up the bestseller charts whenever “alternative facts”—the Orwellian coinage for bald-faced lying—resurfaces in public conversation. The ridiculous... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Open Culture, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. novel",
+      "visual": {
+        "imageUrl": "/visuals/literature.svg",
+        "altZh": "文学频道动态视觉图",
+        "altEn": "Literature animated visual"
+      },
+      "highlight": true
+    },
+    {
+      "id": "literature-literary-hub-1-the-11-best-book-covers-of-november",
+      "channel": "literature",
+      "type": "essay",
+      "title": "文学观察: The 11 Best Book Covers of November",
+      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "titleZh": "文学观察: The 11 Best Book Covers of November",
+      "titleEn": "The 11 Best Book Covers of November",
+      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "summaryEn": "Another month of books, another month of book covers. The year may be winding down, but the book covers are just as exciting as ever. Here are a few of my personal favorites of the month—and later this week, watch",
+      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
+      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
+      "source": "Literary Hub",
+      "sourceName": "Literary Hub",
+      "sourceUrl": "https://lithub.com/feed/",
+      "sourceChannel": "literature",
+      "fetchMethod": "RSS",
+      "foundAt": "https://lithub.com/feed/",
+      "url": "https://lithub.com/the-11-best-book-covers-of-november-2026/",
+      "publishedAt": "2026-11-30T08:55:05.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "图书"
+      ],
+      "tagsZh": [
+        "图书"
+      ],
+      "tagsEn": [
+        "books"
+      ],
+      "credibility": "文学文化来源",
+      "credibilityZh": "文学文化来源",
+      "credibilityEn": "Literary and cultural source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "article",
+      "studentLevel": "easy",
+      "estimatedMinutes": 8,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "expression-reading",
+      "lifeCategoryZh": "阅读表达",
+      "lifeCategoryEn": "Reading and expression",
+      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
+      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
+      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
+      "threePointsZh": [
+        "适合提升阅读、写作、表达、文化理解和文案能力。",
+        "它来自 Literary Hub，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for reading, writing, communication, culture, and copywriting.",
+        "It comes from Literary Hub, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】Another month of books, another month of book covers. The year may be winding down, but the book covers are just as exciting as ever. Here are a few of my personal favorites of the month—and later this week, watch 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] Another month of books, another month of book covers. The year may be winding down, but the book covers are just as exciting as ever. Here are a few of my personal favorites of the month—and later this week, watch First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "Another month of books, another month of book covers. The year may be winding down, but the book covers are just as exciting as ever. Here are a few of my personal favorites of the month—and later this week, watch",
+      "originalExcerptEn": "Another month of books, another month of book covers. The year may be winding down, but the book covers are just as exciting as ever. Here are a few of my personal favorites of the month—and later this week, watch",
+      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
+      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
+      "searchTextZh": "文学观察: The 11 Best Book Covers of November 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Another month of books, another month of book covers. The year may be winding down, but the book covers are just as exciting as ever. Here are a few of my personal favorites of the month—and later this week, watch 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 图书",
+      "searchTextEn": "The 11 Best Book Covers of November Another month of books, another month of book covers. The year may be winding down, but the book covers are just as exciting as ever. Here are a few of my personal favorites of the month—and later this week, watch Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Another month of books, another month of book covers. The year may be winding down, but the book covers are just as exciting as ever. Here are a few of my personal favorites of the month—and later this week, watch First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. books",
+      "visual": {
+        "imageUrl": "/visuals/literature.svg",
+        "altZh": "文学频道动态视觉图",
+        "altEn": "Literature animated visual"
+      },
+      "highlight": true
+    },
+    {
+      "id": "literature-literary-hub-2-on-chasin-fur-the-barbaric-yet-completely-legal-way-to-hunt-wolv",
+      "channel": "literature",
+      "type": "essay",
+      "title": "文学观察: On “Chasin’ Fur,” the Barbaric Yet Completely Legal Way to Hunt Wolves in Wyoming",
+      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "titleZh": "文学观察: On “Chasin’ Fur,” the Barbaric Yet Completely Legal Way to Hunt Wolves in Wyoming",
+      "titleEn": "On “Chasin’ Fur,” the Barbaric Yet Completely Legal Way to Hunt Wolves in Wyoming",
+      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "summaryEn": "The Green River Bar, the oldest building in Daniel, Wyoming—population 148—sits across a two-lane road from a tall stand of trees that every autumn turn a brilliant shimmering gold. For six seasons, from 1833 to 1840, t...",
+      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
+      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
+      "source": "Literary Hub",
+      "sourceName": "Literary Hub",
+      "sourceUrl": "https://lithub.com/feed/",
+      "sourceChannel": "literature",
+      "fetchMethod": "RSS",
+      "foundAt": "https://lithub.com/feed/",
+      "url": "https://lithub.com/on-chasin-fur-the-barbaric-yet-completely-legal-way-to-hunt-wolves-in-wyoming/",
+      "publishedAt": "2026-11-30T08:45:18.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "文学"
+      ],
+      "tagsZh": [
+        "文学"
+      ],
+      "tagsEn": [
+        "literature"
+      ],
+      "credibility": "文学文化来源",
+      "credibilityZh": "文学文化来源",
+      "credibilityEn": "Literary and cultural source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "article",
+      "studentLevel": "easy",
+      "estimatedMinutes": 8,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "expression-reading",
+      "lifeCategoryZh": "阅读表达",
+      "lifeCategoryEn": "Reading and expression",
+      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
+      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
+      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
+      "threePointsZh": [
+        "适合提升阅读、写作、表达、文化理解和文案能力。",
+        "它来自 Literary Hub，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for reading, writing, communication, culture, and copywriting.",
+        "It comes from Literary Hub, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】The Green River Bar, the oldest building in Daniel, Wyoming—population 148—sits across a two-lane road from a tall stand of trees that every autumn turn a brilliant shimmering gold. For six seasons, from 1833 to 1840, t... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] The Green River Bar, the oldest building in Daniel, Wyoming—population 148—sits across a two-lane road from a tall stand of trees that every autumn turn a brilliant shimmering gold. For six seasons, from 1833 to 1840, t... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "The Green River Bar, the oldest building in Daniel, Wyoming—population 148—sits across a two-lane road from a tall stand of trees that every autumn turn a brilliant shimmering gold. For six seasons, from 1833 to 1840, t...",
+      "originalExcerptEn": "The Green River Bar, the oldest building in Daniel, Wyoming—population 148—sits across a two-lane road from a tall stand of trees that every autumn turn a brilliant shimmering gold. For six seasons, from 1833 to 1840, t...",
+      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
+      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
+      "searchTextZh": "文学观察: On “Chasin’ Fur,” the Barbaric Yet Completely Legal Way to Hunt Wolves in Wyoming 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】The Green River Bar, the oldest building in Daniel, Wyoming—population 148—sits across a two-lane road from a tall stand of trees that every autumn turn a brilliant shimmering gold. For six seasons, from 1833 to 1840, t... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
+      "searchTextEn": "On “Chasin’ Fur,” the Barbaric Yet Completely Legal Way to Hunt Wolves in Wyoming The Green River Bar, the oldest building in Daniel, Wyoming—population 148—sits across a two-lane road from a tall stand of trees that every autumn turn a brilliant shimmering gold. For six seasons, from 1833 to 1840, t... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] The Green River Bar, the oldest building in Daniel, Wyoming—population 148—sits across a two-lane road from a tall stand of trees that every autumn turn a brilliant shimmering gold. For six seasons, from 1833 to 1840, t... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
+      "visual": {
+        "imageUrl": "/visuals/literature.svg",
+        "altZh": "文学频道动态视觉图",
+        "altEn": "Literature animated visual"
+      },
+      "highlight": false
+    },
+    {
+      "id": "literature-literary-hub-3-the-literary-film-tv-you-need-to-stream-in-december",
+      "channel": "literature",
+      "type": "essay",
+      "title": "文学观察: The Literary Film & TV You Need to Stream in December",
+      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "titleZh": "文学观察: The Literary Film & TV You Need to Stream in December",
+      "titleEn": "The Literary Film & TV You Need to Stream in December",
+      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "summaryEn": "Every month, all the major streaming services add a host of newly acquired (or just plain new) shows, movies, and documentaries into their ever-rotating libraries. So what’s a dedicated reader to watch? Well, whatever y...",
+      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
+      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
+      "source": "Literary Hub",
+      "sourceName": "Literary Hub",
+      "sourceUrl": "https://lithub.com/feed/",
+      "sourceChannel": "literature",
+      "fetchMethod": "RSS",
+      "foundAt": "https://lithub.com/feed/",
+      "url": "https://lithub.com/the-literary-film-tv-you-need-to-stream-in-december-2026/",
+      "publishedAt": "2026-11-30T08:40:51.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "文学"
+      ],
+      "tagsZh": [
+        "文学"
+      ],
+      "tagsEn": [
+        "literature"
+      ],
+      "credibility": "文学文化来源",
+      "credibilityZh": "文学文化来源",
+      "credibilityEn": "Literary and cultural source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "article",
+      "studentLevel": "easy",
+      "estimatedMinutes": 8,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "study-career",
+      "lifeCategoryZh": "学习就业",
+      "lifeCategoryEn": "Study and jobs",
+      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
+      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field.",
+      "threePointsZh": [
+        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+        "它来自 Literary Hub，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for AI tools, study efficiency, job changes, and digital skills.",
+        "It comes from Literary Hub, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】Every month, all the major streaming services add a host of newly acquired (or just plain new) shows, movies, and documentaries into their ever-rotating libraries. So what’s a dedicated reader to watch? Well, whatever y... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] Every month, all the major streaming services add a host of newly acquired (or just plain new) shows, movies, and documentaries into their ever-rotating libraries. So what’s a dedicated reader to watch? Well, whatever y... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "Every month, all the major streaming services add a host of newly acquired (or just plain new) shows, movies, and documentaries into their ever-rotating libraries. So what’s a dedicated reader to watch? Well, whatever y...",
+      "originalExcerptEn": "Every month, all the major streaming services add a host of newly acquired (or just plain new) shows, movies, and documentaries into their ever-rotating libraries. So what’s a dedicated reader to watch? Well, whatever y...",
+      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
+      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
+      "searchTextZh": "文学观察: The Literary Film & TV You Need to Stream in December 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Every month, all the major streaming services add a host of newly acquired (or just plain new) shows, movies, and documentaries into their ever-rotating libraries. So what’s a dedicated reader to watch? Well, whatever y... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
+      "searchTextEn": "The Literary Film & TV You Need to Stream in December Every month, all the major streaming services add a host of newly acquired (or just plain new) shows, movies, and documentaries into their ever-rotating libraries. So what’s a dedicated reader to watch? Well, whatever y... Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Every month, all the major streaming services add a host of newly acquired (or just plain new) shows, movies, and documentaries into their ever-rotating libraries. So what’s a dedicated reader to watch? Well, whatever y... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
+      "visual": {
+        "imageUrl": "/visuals/literature.svg",
+        "altZh": "文学频道动态视觉图",
+        "altEn": "Literature animated visual"
+      },
+      "highlight": false
+    },
+    {
+      "id": "literature-literary-hub-4-on-eastern-storytelling-jung-and-creating-complex-characters",
+      "channel": "literature",
+      "type": "essay",
+      "title": "文学观察: On Eastern Storytelling, Jung, and Creating Complex Characters",
+      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "titleZh": "文学观察: On Eastern Storytelling, Jung, and Creating Complex Characters",
+      "titleEn": "On Eastern Storytelling, Jung, and Creating Complex Characters",
+      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "summaryEn": "This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In early 21st century life, we are inundated with stories and images that can be generated on command. We are increasingly unsure what is authen...",
+      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
+      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
+      "source": "Literary Hub",
+      "sourceName": "Literary Hub",
+      "sourceUrl": "https://lithub.com/feed/",
+      "sourceChannel": "literature",
+      "fetchMethod": "RSS",
+      "foundAt": "https://lithub.com/feed/",
+      "url": "https://lithub.com/on-eastern-storytelling-jung-and-creating-complex-characters/",
+      "publishedAt": "2026-11-30T08:30:13.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "文学"
+      ],
+      "tagsZh": [
+        "文学"
+      ],
+      "tagsEn": [
+        "literature"
+      ],
+      "credibility": "文学文化来源",
+      "credibilityZh": "文学文化来源",
+      "credibilityEn": "Literary and cultural source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "article",
+      "studentLevel": "easy",
+      "estimatedMinutes": 8,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "expression-reading",
+      "lifeCategoryZh": "阅读表达",
+      "lifeCategoryEn": "Reading and expression",
+      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
+      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
+      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
+      "threePointsZh": [
+        "适合提升阅读、写作、表达、文化理解和文案能力。",
+        "它来自 Literary Hub，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for reading, writing, communication, culture, and copywriting.",
+        "It comes from Literary Hub, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In early 21st century life, we are inundated with stories and images that can be generated on command. We are increasingly unsure what is authen... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In early 21st century life, we are inundated with stories and images that can be generated on command. We are increasingly unsure what is authen... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In early 21st century life, we are inundated with stories and images that can be generated on command. We are increasingly unsure what is authen...",
+      "originalExcerptEn": "This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In early 21st century life, we are inundated with stories and images that can be generated on command. We are increasingly unsure what is authen...",
+      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
+      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
+      "searchTextZh": "文学观察: On Eastern Storytelling, Jung, and Creating Complex Characters 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In early 21st century life, we are inundated with stories and images that can be generated on command. We are increasingly unsure what is authen... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
+      "searchTextEn": "On Eastern Storytelling, Jung, and Creating Complex Characters This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In early 21st century life, we are inundated with stories and images that can be generated on command. We are increasingly unsure what is authen... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In early 21st century life, we are inundated with stories and images that can be generated on command. We are increasingly unsure what is authen... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
+      "visual": {
+        "imageUrl": "/visuals/literature.svg",
+        "altZh": "文学频道动态视觉图",
+        "altEn": "Literature animated visual"
+      },
+      "highlight": false
+    },
+    {
+      "id": "literature-literary-hub-5-this-week-in-literary-history-isaac-asimov-s-i-robot-is-publishe",
+      "channel": "literature",
+      "type": "essay",
+      "title": "文学观察: This Week in Literary History: Isaac Asimov’s I, Robot is Published",
+      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "titleZh": "文学观察: This Week in Literary History: Isaac Asimov’s I, Robot is Published",
+      "titleEn": "This Week in Literary History: Isaac Asimov’s I, Robot is Published",
+      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "summaryEn": "This first appeared in Lit Hub’s Literary History newsletter—sign up here. On December 2, 1950, Isaac Asimov’s first short story collection, I, Robot, was published by the now-defunct Gnome Press, a small press focused...",
+      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
+      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
+      "source": "Literary Hub",
+      "sourceName": "Literary Hub",
+      "sourceUrl": "https://lithub.com/feed/",
+      "sourceChannel": "literature",
+      "fetchMethod": "RSS",
+      "foundAt": "https://lithub.com/feed/",
+      "url": "https://lithub.com/this-week-in-literary-history-isaac-asimovs-i-robot-is-published/",
+      "publishedAt": "2026-11-30T08:15:28.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "文学"
+      ],
+      "tagsZh": [
+        "文学"
+      ],
+      "tagsEn": [
+        "literature"
+      ],
+      "credibility": "文学文化来源",
+      "credibilityZh": "文学文化来源",
+      "credibilityEn": "Literary and cultural source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "article",
+      "studentLevel": "easy",
+      "estimatedMinutes": 8,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "expression-reading",
+      "lifeCategoryZh": "阅读表达",
+      "lifeCategoryEn": "Reading and expression",
+      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
+      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
+      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
+      "threePointsZh": [
+        "适合提升阅读、写作、表达、文化理解和文案能力。",
+        "它来自 Literary Hub，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for reading, writing, communication, culture, and copywriting.",
+        "It comes from Literary Hub, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】This first appeared in Lit Hub’s Literary History newsletter—sign up here. On December 2, 1950, Isaac Asimov’s first short story collection, I, Robot, was published by the now-defunct Gnome Press, a small press focused... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] This first appeared in Lit Hub’s Literary History newsletter—sign up here. On December 2, 1950, Isaac Asimov’s first short story collection, I, Robot, was published by the now-defunct Gnome Press, a small press focused... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "This first appeared in Lit Hub’s Literary History newsletter—sign up here. On December 2, 1950, Isaac Asimov’s first short story collection, I, Robot, was published by the now-defunct Gnome Press, a small press focused...",
+      "originalExcerptEn": "This first appeared in Lit Hub’s Literary History newsletter—sign up here. On December 2, 1950, Isaac Asimov’s first short story collection, I, Robot, was published by the now-defunct Gnome Press, a small press focused...",
+      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
+      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
+      "searchTextZh": "文学观察: This Week in Literary History: Isaac Asimov’s I, Robot is Published 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】This first appeared in Lit Hub’s Literary History newsletter—sign up here. On December 2, 1950, Isaac Asimov’s first short story collection, I, Robot, was published by the now-defunct Gnome Press, a small press focused... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
+      "searchTextEn": "This Week in Literary History: Isaac Asimov’s I, Robot is Published This first appeared in Lit Hub’s Literary History newsletter—sign up here. On December 2, 1950, Isaac Asimov’s first short story collection, I, Robot, was published by the now-defunct Gnome Press, a small press focused... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] This first appeared in Lit Hub’s Literary History newsletter—sign up here. On December 2, 1950, Isaac Asimov’s first short story collection, I, Robot, was published by the now-defunct Gnome Press, a small press focused... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
+      "visual": {
+        "imageUrl": "/visuals/literature.svg",
+        "altZh": "文学频道动态视觉图",
+        "altEn": "Literature animated visual"
+      },
+      "highlight": false
+    },
+    {
+      "id": "literature-literary-hub-6-julian-barnes-and-poets-on-taylor-swift-13-new-books-out-in-pape",
+      "channel": "literature",
+      "type": "essay",
+      "title": "文学观察: Julian Barnes and Poets on Taylor Swift: 13 new books out in paperback this December.",
+      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "titleZh": "文学观察: Julian Barnes and Poets on Taylor Swift: 13 new books out in paperback this December.",
+      "titleEn": "Julian Barnes and Poets on Taylor Swift: 13 new books out in paperback this December.",
+      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "summaryEn": "The end of an extraordinary year approaches, and while it is difficult not to feel a little more optimistic, perhaps, about what 2027 may herald—at least, relative to the geopolitical and emotional sturm und drang that...",
+      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
+      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
+      "source": "Literary Hub",
+      "sourceName": "Literary Hub",
+      "sourceUrl": "https://lithub.com/feed/",
+      "sourceChannel": "literature",
+      "fetchMethod": "RSS",
+      "foundAt": "https://lithub.com/feed/",
+      "url": "https://lithub.com/julian-barnes-and-poets-on-taylor-swift-13-new-books-out-in-paperback-this-december/",
+      "publishedAt": "2026-11-30T08:11:17.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "图书"
+      ],
+      "tagsZh": [
+        "图书"
+      ],
+      "tagsEn": [
+        "books"
+      ],
+      "credibility": "文学文化来源",
+      "credibilityZh": "文学文化来源",
+      "credibilityEn": "Literary and cultural source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "article",
+      "studentLevel": "easy",
+      "estimatedMinutes": 8,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "expression-reading",
+      "lifeCategoryZh": "阅读表达",
+      "lifeCategoryEn": "Reading and expression",
+      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
+      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
+      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
+      "threePointsZh": [
+        "适合提升阅读、写作、表达、文化理解和文案能力。",
+        "它来自 Literary Hub，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for reading, writing, communication, culture, and copywriting.",
+        "It comes from Literary Hub, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】The end of an extraordinary year approaches, and while it is difficult not to feel a little more optimistic, perhaps, about what 2027 may herald—at least, relative to the geopolitical and emotional sturm und drang that... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] The end of an extraordinary year approaches, and while it is difficult not to feel a little more optimistic, perhaps, about what 2027 may herald—at least, relative to the geopolitical and emotional sturm und drang that... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "The end of an extraordinary year approaches, and while it is difficult not to feel a little more optimistic, perhaps, about what 2027 may herald—at least, relative to the geopolitical and emotional sturm und drang that...",
+      "originalExcerptEn": "The end of an extraordinary year approaches, and while it is difficult not to feel a little more optimistic, perhaps, about what 2027 may herald—at least, relative to the geopolitical and emotional sturm und drang that...",
+      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
+      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
+      "searchTextZh": "文学观察: Julian Barnes and Poets on Taylor Swift: 13 new books out in paperback this December. 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】The end of an extraordinary year approaches, and while it is difficult not to feel a little more optimistic, perhaps, about what 2027 may herald—at least, relative to the geopolitical and emotional sturm und drang that... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 图书",
+      "searchTextEn": "Julian Barnes and Poets on Taylor Swift: 13 new books out in paperback this December. The end of an extraordinary year approaches, and while it is difficult not to feel a little more optimistic, perhaps, about what 2027 may herald—at least, relative to the geopolitical and emotional sturm und drang that... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] The end of an extraordinary year approaches, and while it is difficult not to feel a little more optimistic, perhaps, about what 2027 may herald—at least, relative to the geopolitical and emotional sturm und drang that... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. books",
+      "visual": {
+        "imageUrl": "/visuals/literature.svg",
+        "altZh": "文学频道动态视觉图",
+        "altEn": "Literature animated visual"
+      },
+      "highlight": false
+    },
+    {
+      "id": "literature-literary-hub-7-between-you-a-river",
+      "channel": "literature",
+      "type": "essay",
+      "title": "文学观察: Between You a River",
+      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "titleZh": "文学观察: Between You a River",
+      "titleEn": "Between You a River",
+      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "summaryEn": "Some people speak of lifelines, but not me. I have always known life is a river. Dark, infinitely deep. Perhaps it was the books old Tita Nancy gave me, the stories I loved of rivers like the Styx and the",
+      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
+      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
+      "source": "Literary Hub",
+      "sourceName": "Literary Hub",
+      "sourceUrl": "https://lithub.com/feed/",
+      "sourceChannel": "literature",
+      "fetchMethod": "RSS",
+      "foundAt": "https://lithub.com/feed/",
+      "url": "https://lithub.com/between-you-a-river/",
+      "publishedAt": "2026-11-30T08:00:18.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "图书"
+      ],
+      "tagsZh": [
+        "图书"
+      ],
+      "tagsEn": [
+        "books"
+      ],
+      "credibility": "文学文化来源",
+      "credibilityZh": "文学文化来源",
+      "credibilityEn": "Literary and cultural source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "article",
+      "studentLevel": "easy",
+      "estimatedMinutes": 8,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "expression-reading",
+      "lifeCategoryZh": "阅读表达",
+      "lifeCategoryEn": "Reading and expression",
+      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
+      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
+      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
+      "threePointsZh": [
+        "适合提升阅读、写作、表达、文化理解和文案能力。",
+        "它来自 Literary Hub，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for reading, writing, communication, culture, and copywriting.",
+        "It comes from Literary Hub, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】Some people speak of lifelines, but not me. I have always known life is a river. Dark, infinitely deep. Perhaps it was the books old Tita Nancy gave me, the stories I loved of rivers like the Styx and the 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] Some people speak of lifelines, but not me. I have always known life is a river. Dark, infinitely deep. Perhaps it was the books old Tita Nancy gave me, the stories I loved of rivers like the Styx and the First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "Some people speak of lifelines, but not me. I have always known life is a river. Dark, infinitely deep. Perhaps it was the books old Tita Nancy gave me, the stories I loved of rivers like the Styx and the",
+      "originalExcerptEn": "Some people speak of lifelines, but not me. I have always known life is a river. Dark, infinitely deep. Perhaps it was the books old Tita Nancy gave me, the stories I loved of rivers like the Styx and the",
+      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
+      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
+      "searchTextZh": "文学观察: Between You a River 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Some people speak of lifelines, but not me. I have always known life is a river. Dark, infinitely deep. Perhaps it was the books old Tita Nancy gave me, the stories I loved of rivers like the Styx and the 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 图书",
+      "searchTextEn": "Between You a River Some people speak of lifelines, but not me. I have always known life is a river. Dark, infinitely deep. Perhaps it was the books old Tita Nancy gave me, the stories I loved of rivers like the Styx and the Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Some people speak of lifelines, but not me. I have always known life is a river. Dark, infinitely deep. Perhaps it was the books old Tita Nancy gave me, the stories I loved of rivers like the Styx and the First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. books",
+      "visual": {
+        "imageUrl": "/visuals/literature.svg",
+        "altZh": "文学频道动态视觉图",
+        "altEn": "Literature animated visual"
+      },
+      "highlight": false
+    },
+    {
+      "id": "ai-mit-ai-news-0-a-new-model-helps-ai-and-humans-team-up-effectively",
+      "channel": "ai",
+      "type": "news",
+      "title": "AI研究: A new model helps AI and humans team up effectively",
+      "summary": "这条内容来自 MIT AI News，主题聚焦 该领域的新进展。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
+      "titleZh": "AI研究: A new model helps AI and humans team up effectively",
+      "titleEn": "A new model helps AI and humans team up effectively",
+      "summaryZh": "这条内容来自 MIT AI News，主题聚焦 该领域的新进展。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
+      "summaryEn": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+      "reasonZh": "适合了解 AI 技术从研究走向产品的趋势。",
+      "reasonEn": "Useful for understanding how AI moves from research into products.",
+      "source": "MIT AI News",
+      "sourceName": "MIT AI News",
+      "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "sourceChannel": "ai",
+      "fetchMethod": "RSS",
+      "foundAt": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "AI"
+      ],
+      "tagsZh": [
+        "AI"
+      ],
+      "tagsEn": [
+        "AI"
+      ],
+      "credibility": "公开资讯来源",
+      "credibilityZh": "公开资讯来源",
+      "credibilityEn": "Open information source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "article",
+      "studentLevel": "easy",
+      "estimatedMinutes": 6,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "study-career",
+      "lifeCategoryZh": "学习就业",
+      "lifeCategoryEn": "Study and jobs",
+      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
+      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field.",
+      "threePointsZh": [
+        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+        "它来自 MIT AI News，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for AI tools, study efficiency, job changes, and digital skills.",
+        "It comes from MIT AI News, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 MIT AI News，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from MIT AI News, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+      "originalExcerptEn": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+      "useForZh": "适合做 AI 工具观察、课程展示、就业技能和数字素养积累。",
+      "useForEn": "Good for AI tool awareness, class presentation, employability skills, and digital literacy.",
+      "searchTextZh": "AI研究: A new model helps AI and humans team up effectively 这条内容来自 MIT AI News，主题聚焦 该领域的新进展。建议重点查看原文中的方法、数据来源、评估指标和应用边界。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 MIT AI News，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做 AI 工具观察、课程展示、就业技能和数字素养积累。 AI",
+      "searchTextEn": "A new model helps AI and humans team up effectively MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration. Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from MIT AI News, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for AI tool awareness, class presentation, employability skills, and digital literacy. AI",
+      "visual": {
+        "imageUrl": "/visuals/ai.svg",
+        "altZh": "AI频道动态视觉图",
+        "altEn": "AI animated visual"
       },
       "highlight": true
     },
@@ -1127,7 +1802,7 @@
       "highlight": true
     },
     {
-      "id": "literature-open-culture-0-listen-to-the-music-of-the-ancient-world-from-40-000-year-old-fl",
+      "id": "literature-open-culture-1-listen-to-the-music-of-the-ancient-world-from-40-000-year-old-fl",
       "channel": "literature",
       "type": "news",
       "title": "文学观察: Listen to the Music of the Ancient World: From 40,000-Year-Old Flutes to Ancient Greek Songs",
@@ -1202,7 +1877,7 @@
       "highlight": true
     },
     {
-      "id": "literature-open-culture-1-how-a-thanksgiving-crisis-inspired-the-invention-of-swanson-s-tv",
+      "id": "literature-open-culture-2-how-a-thanksgiving-crisis-inspired-the-invention-of-swanson-s-tv",
       "channel": "literature",
       "type": "news",
       "title": "文学观察: How a Thanksgiving Crisis Inspired the Invention of Swanson’s TV Dinner (1953)",
@@ -1274,10 +1949,10 @@
         "altZh": "文学频道动态视觉图",
         "altEn": "Literature animated visual"
       },
-      "highlight": true
+      "highlight": false
     },
     {
-      "id": "literature-open-culture-2-the-illustrated-version-of-alice-s-restaurant-watch-arlo-guthrie",
+      "id": "literature-open-culture-3-the-illustrated-version-of-alice-s-restaurant-watch-arlo-guthrie",
       "channel": "literature",
       "type": "news",
       "title": "文学观察: The Illustrated Version of “Alice’s Restaurant”: Watch Arlo Guthrie’s Thanksgiving Counterculture Classic",
@@ -1352,313 +2027,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-1-what-i-m-thankful-for-literarily",
-      "channel": "literature",
-      "type": "essay",
-      "title": "文学观察: What I’m thankful for, literarily.",
-      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: What I’m thankful for, literarily.",
-      "titleEn": "What I’m thankful for, literarily.",
-      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "– Weird and in person celebrations of books. – Listening to a poem while doing my little stretches. The Library of Congress and Poetry Archive collections, to be specific. – And I’m thankful in advance to the programmer...",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Literary Hub",
-      "sourceName": "Literary Hub",
-      "sourceUrl": "https://lithub.com/feed/",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://lithub.com/feed/",
-      "url": "https://lithub.com/what-im-thankful-for-literarily/",
-      "publishedAt": "2026-11-25T18:54:33.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "诗歌",
-        "档案",
-        "图书"
-      ],
-      "tagsZh": [
-        "诗歌",
-        "档案",
-        "图书"
-      ],
-      "tagsEn": [
-        "poetry",
-        "archive",
-        "books"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "expression-reading",
-      "lifeCategoryZh": "阅读表达",
-      "lifeCategoryEn": "Reading and expression",
-      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
-      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
-      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“诗歌”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for poetry.",
-      "threePointsZh": [
-        "适合提升阅读、写作、表达、文化理解和文案能力。",
-        "它来自 Literary Hub，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for reading, writing, communication, culture, and copywriting.",
-        "It comes from Literary Hub, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】– Weird and in person celebrations of books. – Listening to a poem while doing my little stretches. The Library of Congress and Poetry Archive collections, to be specific. – And I’m thankful in advance to the programmer... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] – Weird and in person celebrations of books. – Listening to a poem while doing my little stretches. The Library of Congress and Poetry Archive collections, to be specific. – And I’m thankful in advance to the programmer... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "– Weird and in person celebrations of books. – Listening to a poem while doing my little stretches. The Library of Congress and Poetry Archive collections, to be specific. – And I’m thankful in advance to the programmer...",
-      "originalExcerptEn": "– Weird and in person celebrations of books. – Listening to a poem while doing my little stretches. The Library of Congress and Poetry Archive collections, to be specific. – And I’m thankful in advance to the programmer...",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: What I’m thankful for, literarily. 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“诗歌”相关的生活、学习或职业判断材料。 【站内导读】– Weird and in person celebrations of books. – Listening to a poem while doing my little stretches. The Library of Congress and Poetry Archive collections, to be specific. – And I’m thankful in advance to the programmer... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 诗歌 档案 图书",
-      "searchTextEn": "What I’m thankful for, literarily. – Weird and in person celebrations of books. – Listening to a poem while doing my little stretches. The Library of Congress and Poetry Archive collections, to be specific. – And I’m thankful in advance to the programmer... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for poetry. [On-site guide] – Weird and in person celebrations of books. – Listening to a poem while doing my little stretches. The Library of Congress and Poetry Archive collections, to be specific. – And I’m thankful in advance to the programmer... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. poetry archive books",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": true
-    },
-    {
-      "id": "literature-literary-hub-2-lit-hub-daily-november-25-2026",
-      "channel": "literature",
-      "type": "essay",
-      "title": "文学观察: Lit Hub Daily: November 25, 2026",
-      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: Lit Hub Daily: November 25, 2026",
-      "titleEn": "Lit Hub Daily: November 25, 2026",
-      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "Noëlle de Leeuw reads Gloria Steinem’s An Unexpected Life and expresses some gratitude. | Lit Hub Criticism Why the Ukrainian battle against Russian domination was over a century in the making. | Lit Hub History On the...",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Literary Hub",
-      "sourceName": "Literary Hub",
-      "sourceUrl": "https://lithub.com/feed/",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://lithub.com/feed/",
-      "url": "https://lithub.com/lit-hub-daily-november-25-2026/",
-      "publishedAt": "2026-11-25T11:30:28.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "批评"
-      ],
-      "tagsZh": [
-        "批评"
-      ],
-      "tagsEn": [
-        "criticism"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "study-career",
-      "lifeCategoryZh": "学习就业",
-      "lifeCategoryEn": "Study and jobs",
-      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
-      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-        "它来自 Literary Hub，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for AI tools, study efficiency, job changes, and digital skills.",
-        "It comes from Literary Hub, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】Noëlle de Leeuw reads Gloria Steinem’s An Unexpected Life and expresses some gratitude. | Lit Hub Criticism Why the Ukrainian battle against Russian domination was over a century in the making. | Lit Hub History On the... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] Noëlle de Leeuw reads Gloria Steinem’s An Unexpected Life and expresses some gratitude. | Lit Hub Criticism Why the Ukrainian battle against Russian domination was over a century in the making. | Lit Hub History On the... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "Noëlle de Leeuw reads Gloria Steinem’s An Unexpected Life and expresses some gratitude. | Lit Hub Criticism Why the Ukrainian battle against Russian domination was over a century in the making. | Lit Hub History On the...",
-      "originalExcerptEn": "Noëlle de Leeuw reads Gloria Steinem’s An Unexpected Life and expresses some gratitude. | Lit Hub Criticism Why the Ukrainian battle against Russian domination was over a century in the making. | Lit Hub History On the...",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: Lit Hub Daily: November 25, 2026 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Noëlle de Leeuw reads Gloria Steinem’s An Unexpected Life and expresses some gratitude. | Lit Hub Criticism Why the Ukrainian battle against Russian domination was over a century in the making. | Lit Hub History On the... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 批评",
-      "searchTextEn": "Lit Hub Daily: November 25, 2026 Noëlle de Leeuw reads Gloria Steinem’s An Unexpected Life and expresses some gratitude. | Lit Hub Criticism Why the Ukrainian battle against Russian domination was over a century in the making. | Lit Hub History On the... Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Noëlle de Leeuw reads Gloria Steinem’s An Unexpected Life and expresses some gratitude. | Lit Hub Criticism Why the Ukrainian battle against Russian domination was over a century in the making. | Lit Hub History On the... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. criticism",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
-      "id": "literature-literary-hub-3-gratitude-for-gloria-steinem",
-      "channel": "literature",
-      "type": "essay",
-      "title": "文学观察: Gratitude for Gloria Steinem",
-      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: Gratitude for Gloria Steinem",
-      "titleEn": "Gratitude for Gloria Steinem",
-      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "Gloria Steinem was booked up. There had been luncheons and interviews scheduled for the fall; a high-profile conversation with Katie Couric at 92NY and a prominent place in The New Yorker Festival’s lineup. She left app...",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Literary Hub",
-      "sourceName": "Literary Hub",
-      "sourceUrl": "https://lithub.com/feed/",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://lithub.com/feed/",
-      "url": "https://lithub.com/gratitude-for-gloria-steinem/",
-      "publishedAt": "2026-11-25T09:00:35.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "图书"
-      ],
-      "tagsZh": [
-        "图书"
-      ],
-      "tagsEn": [
-        "books"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "expression-reading",
-      "lifeCategoryZh": "阅读表达",
-      "lifeCategoryEn": "Reading and expression",
-      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
-      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
-      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合提升阅读、写作、表达、文化理解和文案能力。",
-        "它来自 Literary Hub，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for reading, writing, communication, culture, and copywriting.",
-        "It comes from Literary Hub, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】Gloria Steinem was booked up. There had been luncheons and interviews scheduled for the fall; a high-profile conversation with Katie Couric at 92NY and a prominent place in The New Yorker Festival’s lineup. She left app... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] Gloria Steinem was booked up. There had been luncheons and interviews scheduled for the fall; a high-profile conversation with Katie Couric at 92NY and a prominent place in The New Yorker Festival’s lineup. She left app... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "Gloria Steinem was booked up. There had been luncheons and interviews scheduled for the fall; a high-profile conversation with Katie Couric at 92NY and a prominent place in The New Yorker Festival’s lineup. She left app...",
-      "originalExcerptEn": "Gloria Steinem was booked up. There had been luncheons and interviews scheduled for the fall; a high-profile conversation with Katie Couric at 92NY and a prominent place in The New Yorker Festival’s lineup. She left app...",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: Gratitude for Gloria Steinem 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Gloria Steinem was booked up. There had been luncheons and interviews scheduled for the fall; a high-profile conversation with Katie Couric at 92NY and a prominent place in The New Yorker Festival’s lineup. She left app... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 图书",
-      "searchTextEn": "Gratitude for Gloria Steinem Gloria Steinem was booked up. There had been luncheons and interviews scheduled for the fall; a high-profile conversation with Katie Couric at 92NY and a prominent place in The New Yorker Festival’s lineup. She left app... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Gloria Steinem was booked up. There had been luncheons and interviews scheduled for the fall; a high-profile conversation with Katie Couric at 92NY and a prominent place in The New Yorker Festival’s lineup. She left app... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. books",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
-      "id": "literature-literary-hub-4-the-radicalization-of-eugene-v-debs-and-the-country-he-radicaliz",
-      "channel": "literature",
-      "type": "essay",
-      "title": "文学观察: The Radicalization of Eugene V. Debs and the Country He Radicalized in Return",
-      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: The Radicalization of Eugene V. Debs and the Country He Radicalized in Return",
-      "titleEn": "The Radicalization of Eugene V. Debs and the Country He Radicalized in Return",
-      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "On a foggy September morning in 1877, Eugene Victor Debs adjusted his suit collar and set out for the Indiana State House. Just shy of twenty-two years old, he’d been a member of his labor union, the Brotherhood of Loco...",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Literary Hub",
-      "sourceName": "Literary Hub",
-      "sourceUrl": "https://lithub.com/feed/",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://lithub.com/feed/",
-      "url": "https://lithub.com/the-radicalization-of-eugene-v-debs-and-the-country-he-radicalized-in-return/",
-      "publishedAt": "2026-11-25T09:00:25.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "文学"
-      ],
-      "tagsZh": [
-        "文学"
-      ],
-      "tagsEn": [
-        "literature"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "expression-reading",
-      "lifeCategoryZh": "阅读表达",
-      "lifeCategoryEn": "Reading and expression",
-      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
-      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
-      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合提升阅读、写作、表达、文化理解和文案能力。",
-        "它来自 Literary Hub，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for reading, writing, communication, culture, and copywriting.",
-        "It comes from Literary Hub, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】On a foggy September morning in 1877, Eugene Victor Debs adjusted his suit collar and set out for the Indiana State House. Just shy of twenty-two years old, he’d been a member of his labor union, the Brotherhood of Loco... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] On a foggy September morning in 1877, Eugene Victor Debs adjusted his suit collar and set out for the Indiana State House. Just shy of twenty-two years old, he’d been a member of his labor union, the Brotherhood of Loco... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "On a foggy September morning in 1877, Eugene Victor Debs adjusted his suit collar and set out for the Indiana State House. Just shy of twenty-two years old, he’d been a member of his labor union, the Brotherhood of Loco...",
-      "originalExcerptEn": "On a foggy September morning in 1877, Eugene Victor Debs adjusted his suit collar and set out for the Indiana State House. Just shy of twenty-two years old, he’d been a member of his labor union, the Brotherhood of Loco...",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: The Radicalization of Eugene V. Debs and the Country He Radicalized in Return 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】On a foggy September morning in 1877, Eugene Victor Debs adjusted his suit collar and set out for the Indiana State House. Just shy of twenty-two years old, he’d been a member of his labor union, the Brotherhood of Loco... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
-      "searchTextEn": "The Radicalization of Eugene V. Debs and the Country He Radicalized in Return On a foggy September morning in 1877, Eugene Victor Debs adjusted his suit collar and set out for the Indiana State House. Just shy of twenty-two years old, he’d been a member of his labor union, the Brotherhood of Loco... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] On a foggy September morning in 1877, Eugene Victor Debs adjusted his suit collar and set out for the Indiana State House. Just shy of twenty-two years old, he’d been a member of his labor union, the Brotherhood of Loco... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
-      "id": "literature-open-culture-3-the-map-of-ancient-philosophy-animation-shows-how-socrates-arist",
+      "id": "literature-open-culture-4-the-map-of-ancient-philosophy-animation-shows-how-socrates-arist",
       "channel": "literature",
       "type": "news",
       "title": "文学观察: The Map of Ancient Philosophy: Animation Shows How Socrates, Aristotle, Confucius, the Buddha & Other Great Thinkers Fit Together",
@@ -1725,231 +2094,6 @@
       "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
       "searchTextZh": "文学观察: The Map of Ancient Philosophy: Animation Shows How Socrates, Aristotle, Confucius, the Buddha & Other Great Thinkers Fit Together 这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Here on Open Culture, we’ve often featured the charming and informative posters of Domain of Science. Each one maps out a different field of knowledge: there’s biology, physics, chemistry, quantum physics, quantum compu... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Open Culture，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
       "searchTextEn": "The Map of Ancient Philosophy: Animation Shows How Socrates, Aristotle, Confucius, the Buddha & Other Great Thinkers Fit Together Here on Open Culture, we’ve often featured the charming and informative posters of Domain of Science. Each one maps out a different field of knowledge: there’s biology, physics, chemistry, quantum physics, quantum compu... Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Here on Open Culture, we’ve often featured the charming and informative posters of Domain of Science. Each one maps out a different field of knowledge: there’s biology, physics, chemistry, quantum physics, quantum compu... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Open Culture, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
-      "id": "literature-literary-hub-5-1918-or-2014-on-russia-s-cyclical-aggression-against-ukraine",
-      "channel": "literature",
-      "type": "essay",
-      "title": "文学观察: 1918 or 2014? On Russia’s Cyclical Aggression Against Ukraine",
-      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: 1918 or 2014? On Russia’s Cyclical Aggression Against Ukraine",
-      "titleEn": "1918 or 2014? On Russia’s Cyclical Aggression Against Ukraine",
-      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "Fingers, frozen to the bone in the damp cold, barely obey. A trembling hand fumbles in the scratchy wool of an overcoat pocket for another five-round clip. That damned bolt again. The last round stuck fast. One strike....",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Literary Hub",
-      "sourceName": "Literary Hub",
-      "sourceUrl": "https://lithub.com/feed/",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://lithub.com/feed/",
-      "url": "https://lithub.com/1918-or-2014-on-russias-cyclical-aggression-against-ukraine/",
-      "publishedAt": "2026-11-25T08:45:07.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "文学"
-      ],
-      "tagsZh": [
-        "文学"
-      ],
-      "tagsEn": [
-        "literature"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "study-career",
-      "lifeCategoryZh": "学习就业",
-      "lifeCategoryEn": "Study and jobs",
-      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
-      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-        "它来自 Literary Hub，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for AI tools, study efficiency, job changes, and digital skills.",
-        "It comes from Literary Hub, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】Fingers, frozen to the bone in the damp cold, barely obey. A trembling hand fumbles in the scratchy wool of an overcoat pocket for another five-round clip. That damned bolt again. The last round stuck fast. One strike.... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] Fingers, frozen to the bone in the damp cold, barely obey. A trembling hand fumbles in the scratchy wool of an overcoat pocket for another five-round clip. That damned bolt again. The last round stuck fast. One strike.... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "Fingers, frozen to the bone in the damp cold, barely obey. A trembling hand fumbles in the scratchy wool of an overcoat pocket for another five-round clip. That damned bolt again. The last round stuck fast. One strike....",
-      "originalExcerptEn": "Fingers, frozen to the bone in the damp cold, barely obey. A trembling hand fumbles in the scratchy wool of an overcoat pocket for another five-round clip. That damned bolt again. The last round stuck fast. One strike....",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: 1918 or 2014? On Russia’s Cyclical Aggression Against Ukraine 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Fingers, frozen to the bone in the damp cold, barely obey. A trembling hand fumbles in the scratchy wool of an overcoat pocket for another five-round clip. That damned bolt again. The last round stuck fast. One strike.... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
-      "searchTextEn": "1918 or 2014? On Russia’s Cyclical Aggression Against Ukraine Fingers, frozen to the bone in the damp cold, barely obey. A trembling hand fumbles in the scratchy wool of an overcoat pocket for another five-round clip. That damned bolt again. The last round stuck fast. One strike.... Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Fingers, frozen to the bone in the damp cold, barely obey. A trembling hand fumbles in the scratchy wool of an overcoat pocket for another five-round clip. That damned bolt again. The last round stuck fast. One strike.... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
-      "id": "literature-literary-hub-6-finding-my-way-in-the-wilderness-with-brush-and-pen",
-      "channel": "literature",
-      "type": "essay",
-      "title": "文学观察: Finding My Way in the Wilderness with Brush and Pen",
-      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: Finding My Way in the Wilderness with Brush and Pen",
-      "titleEn": "Finding My Way in the Wilderness with Brush and Pen",
-      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "In 1994, as a refugee from New York City advertising (an accidental career resulting from a failed attempt to convert my biology degree into artistic fame in the big city), I returned to my home state of Vermont and dove",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Literary Hub",
-      "sourceName": "Literary Hub",
-      "sourceUrl": "https://lithub.com/feed/",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://lithub.com/feed/",
-      "url": "https://lithub.com/finding-my-way-in-the-wilderness-with-brush-and-pen/",
-      "publishedAt": "2026-11-25T08:35:48.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "文学"
-      ],
-      "tagsZh": [
-        "文学"
-      ],
-      "tagsEn": [
-        "literature"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "study-career",
-      "lifeCategoryZh": "学习就业",
-      "lifeCategoryEn": "Study and jobs",
-      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
-      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-        "它来自 Literary Hub，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for AI tools, study efficiency, job changes, and digital skills.",
-        "It comes from Literary Hub, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】In 1994, as a refugee from New York City advertising (an accidental career resulting from a failed attempt to convert my biology degree into artistic fame in the big city), I returned to my home state of Vermont and dove 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] In 1994, as a refugee from New York City advertising (an accidental career resulting from a failed attempt to convert my biology degree into artistic fame in the big city), I returned to my home state of Vermont and dove First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "In 1994, as a refugee from New York City advertising (an accidental career resulting from a failed attempt to convert my biology degree into artistic fame in the big city), I returned to my home state of Vermont and dove",
-      "originalExcerptEn": "In 1994, as a refugee from New York City advertising (an accidental career resulting from a failed attempt to convert my biology degree into artistic fame in the big city), I returned to my home state of Vermont and dove",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: Finding My Way in the Wilderness with Brush and Pen 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】In 1994, as a refugee from New York City advertising (an accidental career resulting from a failed attempt to convert my biology degree into artistic fame in the big city), I returned to my home state of Vermont and dove 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
-      "searchTextEn": "Finding My Way in the Wilderness with Brush and Pen In 1994, as a refugee from New York City advertising (an accidental career resulting from a failed attempt to convert my biology degree into artistic fame in the big city), I returned to my home state of Vermont and dove Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] In 1994, as a refugee from New York City advertising (an accidental career resulting from a failed attempt to convert my biology degree into artistic fame in the big city), I returned to my home state of Vermont and dove First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
-      "id": "literature-literary-hub-7-november-s-best-reviewed-fiction",
-      "channel": "literature",
-      "type": "essay",
-      "title": "文学观察: November’s Best Reviewed Fiction",
-      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: November’s Best Reviewed Fiction",
-      "titleEn": "November’s Best Reviewed Fiction",
-      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1....",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Literary Hub",
-      "sourceName": "Literary Hub",
-      "sourceUrl": "https://lithub.com/feed/",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://lithub.com/feed/",
-      "url": "https://lithub.com/novembers-best-reviewed-fiction-2026/",
-      "publishedAt": "2026-11-25T08:19:37.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "图书"
-      ],
-      "tagsZh": [
-        "图书"
-      ],
-      "tagsEn": [
-        "books"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "study-career",
-      "lifeCategoryZh": "学习就业",
-      "lifeCategoryEn": "Study and jobs",
-      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
-      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-        "它来自 Literary Hub，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for AI tools, study efficiency, job changes, and digital skills.",
-        "It comes from Literary Hub, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1.... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1.... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1....",
-      "originalExcerptEn": "Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1....",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: November’s Best Reviewed Fiction 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1.... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 图书",
-      "searchTextEn": "November’s Best Reviewed Fiction Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1.... Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Louise Kennedy’s Stations, Daisy Johnson’s Long Wave, and Tom Drury’s West of Loveland all feature among the best reviewed fiction titles of the month. Brought to you by Book Marks, Lit Hub’s home for book reviews. * 1.... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. books",
       "visual": {
         "imageUrl": "/visuals/literature.svg",
         "altZh": "文学频道动态视觉图",
@@ -2033,7 +2177,7 @@
       "highlight": false
     },
     {
-      "id": "ai-mit-ai-news-0-agentic-system-personalizes-physical-controls-to-help-users-dj-their-art",
+      "id": "ai-mit-ai-news-1-agentic-system-personalizes-physical-controls-to-help-users-dj-their-art",
       "channel": "ai",
       "type": "news",
       "title": "AI研究: Agentic system personalizes physical controls to help users “DJ their art”",
@@ -2108,7 +2252,7 @@
       "highlight": true
     },
     {
-      "id": "literature-open-culture-4-25-films-inspired-by-edgar-allan-poe-online-the-fall-of-the-hous",
+      "id": "literature-open-culture-5-25-films-inspired-by-edgar-allan-poe-online-the-fall-of-the-hous",
       "channel": "literature",
       "type": "news",
       "title": "文学观察: 25 Films Inspired by Edgar Allan Poe Online: The Fall of the House of Usher, The Tell-Tale Heart, and More",
@@ -2183,7 +2327,7 @@
       "highlight": false
     },
     {
-      "id": "literature-open-culture-5-marie-curie-became-the-first-woman-to-win-a-nobel-prize-the-firs",
+      "id": "literature-open-culture-6-marie-curie-became-the-first-woman-to-win-a-nobel-prize-the-firs",
       "channel": "literature",
       "type": "news",
       "title": "文学观察: Marie Curie Became the First Woman to Win a Nobel Prize, the First Person to Win Twice, and the Only Person in History to Win in Two Different Sciences",
@@ -2258,156 +2402,6 @@
       "highlight": false
     },
     {
-      "id": "ai-mit-ai-news-1-many-languages-one-common-neural-code",
-      "channel": "ai",
-      "type": "news",
-      "title": "AI研究: Many languages, one common neural code",
-      "summary": "这条内容来自 MIT AI News，主题聚焦 该领域的新进展。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
-      "titleZh": "AI研究: Many languages, one common neural code",
-      "titleEn": "Many languages, one common neural code",
-      "summaryZh": "这条内容来自 MIT AI News，主题聚焦 该领域的新进展。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
-      "summaryEn": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
-      "reasonZh": "适合了解 AI 技术从研究走向产品的趋势。",
-      "reasonEn": "Useful for understanding how AI moves from research into products.",
-      "source": "MIT AI News",
-      "sourceName": "MIT AI News",
-      "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2",
-      "sourceChannel": "ai",
-      "fetchMethod": "RSS",
-      "foundAt": "https://news.mit.edu/rss/topic/artificial-intelligence2",
-      "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
-      "publishedAt": "2026-11-23T21:15:00.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "AI"
-      ],
-      "tagsZh": [
-        "AI"
-      ],
-      "tagsEn": [
-        "AI"
-      ],
-      "credibility": "公开资讯来源",
-      "credibilityZh": "公开资讯来源",
-      "credibilityEn": "Open information source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 6,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "study-career",
-      "lifeCategoryZh": "学习就业",
-      "lifeCategoryEn": "Study and jobs",
-      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
-      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-        "它来自 MIT AI News，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for AI tools, study efficiency, job changes, and digital skills.",
-        "It comes from MIT AI News, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 MIT AI News，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from MIT AI News, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
-      "originalExcerptEn": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
-      "useForZh": "适合做 AI 工具观察、课程展示、就业技能和数字素养积累。",
-      "useForEn": "Good for AI tool awareness, class presentation, employability skills, and digital literacy.",
-      "searchTextZh": "AI研究: Many languages, one common neural code 这条内容来自 MIT AI News，主题聚焦 该领域的新进展。建议重点查看原文中的方法、数据来源、评估指标和应用边界。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 MIT AI News，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做 AI 工具观察、课程展示、就业技能和数字素养积累。 AI",
-      "searchTextEn": "Many languages, one common neural code Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way. Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from MIT AI News, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for AI tool awareness, class presentation, employability skills, and digital literacy. AI",
-      "visual": {
-        "imageUrl": "/visuals/ai.svg",
-        "altZh": "AI频道动态视觉图",
-        "altEn": "AI animated visual"
-      },
-      "highlight": true
-    },
-    {
-      "id": "literature-open-culture-6-behold-the-most-detailed-painting-in-history-the-ghent-altarpiec",
-      "channel": "literature",
-      "type": "news",
-      "title": "文学观察: Behold the Most Detailed Painting in History: The Ghent Altarpiece",
-      "summary": "这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: Behold the Most Detailed Painting in History: The Ghent Altarpiece",
-      "titleEn": "Behold the Most Detailed Painting in History: The Ghent Altarpiece",
-      "summaryZh": "这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "These days, if you want to see a particular painting, you can almost certainly pull it up online in seconds. In more and more cases, the resolution of the image will be so high that you can zoom in and in and in: such a...",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Open Culture",
-      "sourceName": "Open Culture",
-      "sourceUrl": "https://www.openculture.com/feed",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://www.openculture.com/feed",
-      "url": "https://www.openculture.com/2026/11/behold-the-most-detailed-painting-in-history-the-ghent-altarpiece.html",
-      "publishedAt": "2026-11-23T10:00:00.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "文学"
-      ],
-      "tagsZh": [
-        "文学"
-      ],
-      "tagsEn": [
-        "literature"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "study-career",
-      "lifeCategoryZh": "学习就业",
-      "lifeCategoryEn": "Study and jobs",
-      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
-      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-        "它来自 Open Culture，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for AI tools, study efficiency, job changes, and digital skills.",
-        "It comes from Open Culture, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】These days, if you want to see a particular painting, you can almost certainly pull it up online in seconds. In more and more cases, the resolution of the image will be so high that you can zoom in and in and in: such a... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Open Culture，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] These days, if you want to see a particular painting, you can almost certainly pull it up online in seconds. In more and more cases, the resolution of the image will be so high that you can zoom in and in and in: such a... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Open Culture, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "These days, if you want to see a particular painting, you can almost certainly pull it up online in seconds. In more and more cases, the resolution of the image will be so high that you can zoom in and in and in: such a...",
-      "originalExcerptEn": "These days, if you want to see a particular painting, you can almost certainly pull it up online in seconds. In more and more cases, the resolution of the image will be so high that you can zoom in and in and in: such a...",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: Behold the Most Detailed Painting in History: The Ghent Altarpiece 这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】These days, if you want to see a particular painting, you can almost certainly pull it up online in seconds. In more and more cases, the resolution of the image will be so high that you can zoom in and in and in: such a... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Open Culture，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
-      "searchTextEn": "Behold the Most Detailed Painting in History: The Ghent Altarpiece These days, if you want to see a particular painting, you can almost certainly pull it up online in seconds. In more and more cases, the resolution of the image will be so high that you can zoom in and in and in: such a... Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] These days, if you want to see a particular painting, you can almost certainly pull it up online in seconds. In more and more cases, the resolution of the image will be so high that you can zoom in and in and in: such a... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Open Culture, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
       "id": "fallback-ai-agent-tools",
       "channel": "ai",
       "type": "news",
@@ -2426,7 +2420,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://news.mit.edu/topic/artificial-intelligence2",
-      "publishedAt": "2026-11-29T08:47:13.843Z",
+      "publishedAt": "2026-11-30T09:51:55.340Z",
       "dateLabel": "published",
       "tags": [
         "Agent",
@@ -2507,7 +2501,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://lithub.com/",
-      "publishedAt": "2026-11-29T08:47:13.843Z",
+      "publishedAt": "2026-11-30T09:51:55.340Z",
       "dateLabel": "published",
       "tags": [
         "文学批评",
@@ -2588,7 +2582,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sleep+metabolic+mental+health",
-      "publishedAt": "2026-11-29T08:47:13.843Z",
+      "publishedAt": "2026-11-30T09:51:55.340Z",
       "dateLabel": "published",
       "tags": [
         "睡眠",
@@ -2669,7 +2663,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-11-29T08:47:13.843Z",
+      "publishedAt": "2026-11-30T09:51:55.340Z",
       "dateLabel": "published",
       "tags": [
         "AI入门",
@@ -2750,7 +2744,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-11-29T08:47:13.843Z",
+      "publishedAt": "2026-11-30T09:51:55.340Z",
       "dateLabel": "published",
       "tags": [
         "健康科普",
