@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T09:04:28.284Z",
+  "generatedAt": "2026-12-06T08:52:09.685Z",
   "status": "live",
   "notices": [
     "医学健康内容仅供学习研究，不替代专业医疗建议。",
     "自动摘要用于快速筛选，请以原文链接为准。",
     "期刊全文受版权保护；本站仅整理公开题录、摘要线索与原始访问入口。",
-    "部分来源暂时不可用，已保留可展示内容。失败来源：arXiv AI: This operation was aborted；WHO Health Topics: 404 Not Found；PubMed Sleep Health: 429 Too Many Requests"
+    "部分来源暂时不可用，已保留可展示内容。失败来源：arXiv AI: 403 Forbidden；WHO Health Topics: 404 Not Found；PubMed Sleep Health: 429 Too Many Requests"
   ],
   "languages": [
     "zh",
@@ -86,6 +86,87 @@
   ],
   "items": [
     {
+      "id": "health-pubmed-43143094",
+      "channel": "health",
+      "type": "paper",
+      "title": "医学健康文献: Safety of the RTS,S/AS01(E) malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study.",
+      "summary": "这条内容来自 The Lancet. Global health，与 该领域的新进展 相关。阅读时请关注研究类型、样本量、适用人群和结论边界。",
+      "titleZh": "医学健康文献: Safety of the RTS,S/AS01(E) malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study.",
+      "titleEn": "Safety of the RTS,S/AS01(E) malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study.",
+      "summaryZh": "这条内容来自 The Lancet. Global health，与 该领域的新进展 相关。阅读时请关注研究类型、样本量、适用人群和结论边界。",
+      "summaryEn": "RTS,S/AS01 E is the first malaria vaccine recommended for widespread use and is being introduced through routine immunisation programmes in malaria-endemic areas. Previous clinical and implementation studies supported i...",
+      "reasonZh": "适合学习医学健康证据，但需要结合原文谨慎判断。",
+      "reasonEn": "Useful for studying medical evidence, but interpret with the original source.",
+      "source": "The Lancet. Global health",
+      "sourceName": "The Lancet. Global health",
+      "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28Lancet+%5Bjour%5D+OR+Lancet+Digital+Health+%5Bjour%5D+OR+Lancet+Global+Health+%5Bjour%5D+OR+Lancet+Public+Health+%5Bjour%5D+OR+Lancet+Healthy+Longevity+%5Bjour%5D+OR+Lancet+Regional+Health+%5Bjour%5D%29+AND+%28%22last+14+days%22%5BPDat%5D%29&retmode=json&retmax=12&sort=pub_date",
+      "sourceChannel": "health",
+      "fetchMethod": "PubMed API",
+      "foundAt": "PubMed / The Lancet. Global health",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143094/",
+      "publishedAt": "2026-12-06T08:52:09.629Z",
+      "dateLabel": "collected",
+      "tags": [
+        "柳叶刀",
+        "临床研究",
+        "最新文献"
+      ],
+      "tagsZh": [
+        "柳叶刀",
+        "临床研究",
+        "最新文献"
+      ],
+      "tagsEn": [
+        "The Lancet",
+        "clinical research",
+        "latest literature"
+      ],
+      "credibility": "医学文献索引",
+      "credibilityZh": "顶级期刊：柳叶刀系列",
+      "credibilityEn": "Premier journal: The Lancet family",
+      "journal": "The Lancet. Global health",
+      "sourceTier": "premier-journal",
+      "priority": 10,
+      "sourceFormat": "article",
+      "studentLevel": "guided",
+      "estimatedMinutes": 15,
+      "learningActionZh": "先读中文导读，再重点查看摘要、研究对象和结论边界。",
+      "learningActionEn": "Read the guide first, then focus on the abstract, participants, and limits.",
+      "lifeCategory": "medical-evidence",
+      "lifeCategoryZh": "医学证据",
+      "lifeCategoryEn": "Medical evidence",
+      "lifeCategoryReasonZh": "适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。",
+      "lifeCategoryReasonEn": "Useful for disease, public health, and medical evidence, with careful interpretation.",
+      "lifeRelevanceZh": "适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for disease, public health, and medical evidence, with careful interpretation. For vocational college readers, use it as practical context for new developments in this field.",
+      "threePointsZh": [
+        "适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。",
+        "它来自 The Lancet. Global health，不是随机生成的话题。",
+        "医学健康内容要看研究对象、样本和结论边界，不能直接当成个人诊断。"
+      ],
+      "threePointsEn": [
+        "Useful for disease, public health, and medical evidence, with careful interpretation.",
+        "It comes from The Lancet. Global health, not from an empty topic shell.",
+        "Check population, evidence type, and limits before applying it personally."
+      ],
+      "studentTakeawayZh": "先理解结论说了什么，再看它适不适合自己的年龄、身体情况和生活场景。遇到健康问题仍要咨询专业人员。",
+      "studentTakeawayEn": "Understand the claim first, then check whether it applies to your age, health status, and situation. For care decisions, ask a professional.",
+      "readOnSiteZh": "【站内导读】RTS,S/AS01 E is the first malaria vaccine recommended for widespread use and is being introduced through routine immunisation programmes in malaria-endemic areas. Previous clinical and implementation studies supported i... 你可以先记住三件事：适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。；它来自 The Lancet. Global health，不是随机生成的话题。；医学健康内容要看研究对象、样本和结论边界，不能直接当成个人诊断。。",
+      "readOnSiteEn": "[On-site guide] RTS,S/AS01 E is the first malaria vaccine recommended for widespread use and is being introduced through routine immunisation programmes in malaria-endemic areas. Previous clinical and implementation studies supported i... First remember: Useful for disease, public health, and medical evidence, with careful interpretation.; It comes from The Lancet. Global health, not from an empty topic shell.; Check population, evidence type, and limits before applying it personally..",
+      "originalExcerptZh": "RTS,S/AS01 E is the first malaria vaccine recommended for widespread use and is being introduced through routine immunisation programmes in malaria-endemic areas. Previous clinical and implementation studies supported i...",
+      "originalExcerptEn": "RTS,S/AS01 E is the first malaria vaccine recommended for widespread use and is being introduced through routine immunisation programmes in malaria-endemic areas. Previous clinical and implementation studies supported i...",
+      "useForZh": "适合做健康常识学习、课堂讨论、选题素材，不适合替代诊断。",
+      "useForEn": "Good for health literacy, class discussion, and topic selection, not diagnosis.",
+      "searchTextZh": "医学健康文献: Safety of the RTS,S/AS01(E) malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study. 这条内容来自 The Lancet. Global health，与 该领域的新进展 相关。阅读时请关注研究类型、样本量、适用人群和结论边界。 医学证据 适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。 适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】RTS,S/AS01 E is the first malaria vaccine recommended for widespread use and is being introduced through routine immunisation programmes in malaria-endemic areas. Previous clinical and implementation studies supported i... 你可以先记住三件事：适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。；它来自 The Lancet. Global health，不是随机生成的话题。；医学健康内容要看研究对象、样本和结论边界，不能直接当成个人诊断。。 先理解结论说了什么，再看它适不适合自己的年龄、身体情况和生活场景。遇到健康问题仍要咨询专业人员。 适合做健康常识学习、课堂讨论、选题素材，不适合替代诊断。 柳叶刀 临床研究 最新文献",
+      "searchTextEn": "Safety of the RTS,S/AS01(E) malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study. RTS,S/AS01 E is the first malaria vaccine recommended for widespread use and is being introduced through routine immunisation programmes in malaria-endemic areas. Previous clinical and implementation studies supported i... Medical evidence Useful for disease, public health, and medical evidence, with careful interpretation. Useful for disease, public health, and medical evidence, with careful interpretation. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] RTS,S/AS01 E is the first malaria vaccine recommended for widespread use and is being introduced through routine immunisation programmes in malaria-endemic areas. Previous clinical and implementation studies supported i... First remember: Useful for disease, public health, and medical evidence, with careful interpretation.; It comes from The Lancet. Global health, not from an empty topic shell.; Check population, evidence type, and limits before applying it personally.. Understand the claim first, then check whether it applies to your age, health status, and situation. For care decisions, ask a professional. Good for health literacy, class discussion, and topic selection, not diagnosis. The Lancet clinical research latest literature",
+      "visual": {
+        "imageUrl": "/visuals/health.svg",
+        "altZh": "医学健康频道动态视觉图",
+        "altEn": "Medical Health animated visual"
+      },
+      "highlight": true
+    },
+    {
       "id": "health-pubmed-43132087",
       "channel": "health",
       "type": "paper",
@@ -104,7 +185,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132087/",
-      "publishedAt": "2026-12-05T09:04:28.229Z",
+      "publishedAt": "2026-12-06T08:52:09.629Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -185,7 +266,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132086/",
-      "publishedAt": "2026-12-05T09:04:28.229Z",
+      "publishedAt": "2026-12-06T08:52:09.629Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -266,7 +347,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132078/",
-      "publishedAt": "2026-12-05T09:04:28.229Z",
+      "publishedAt": "2026-12-06T08:52:09.629Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -347,7 +428,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126166/",
-      "publishedAt": "2026-12-05T09:04:28.229Z",
+      "publishedAt": "2026-12-06T08:52:09.629Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -428,7 +509,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044620/",
-      "publishedAt": "2026-12-05T09:04:28.229Z",
+      "publishedAt": "2026-12-06T08:52:09.629Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -509,7 +590,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43118982/",
-      "publishedAt": "2026-12-05T09:04:28.229Z",
+      "publishedAt": "2026-12-06T08:52:09.629Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -590,7 +671,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43118981/",
-      "publishedAt": "2026-12-05T09:04:28.229Z",
+      "publishedAt": "2026-12-06T08:52:09.629Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -671,7 +752,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085384/",
-      "publishedAt": "2026-12-05T09:04:28.229Z",
+      "publishedAt": "2026-12-06T08:52:09.629Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -752,7 +833,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085383/",
-      "publishedAt": "2026-12-05T09:04:28.229Z",
+      "publishedAt": "2026-12-06T08:52:09.629Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -833,7 +914,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085382/",
-      "publishedAt": "2026-12-05T09:04:28.229Z",
+      "publishedAt": "2026-12-06T08:52:09.629Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -896,83 +977,77 @@
       "highlight": true
     },
     {
-      "id": "health-pubmed-43008774",
-      "channel": "health",
-      "type": "paper",
-      "title": "医学健康文献: Beyond chronological age: physical function and muscle health as clinically meaningful ageing clocks.",
-      "summary": "这条内容来自 The lancet. Healthy longevity，与 该领域的新进展 相关。阅读时请关注研究类型、样本量、适用人群和结论边界。",
-      "titleZh": "医学健康文献: Beyond chronological age: physical function and muscle health as clinically meaningful ageing clocks.",
-      "titleEn": "Beyond chronological age: physical function and muscle health as clinically meaningful ageing clocks.",
-      "summaryZh": "这条内容来自 The lancet. Healthy longevity，与 该领域的新进展 相关。阅读时请关注研究类型、样本量、适用人群和结论边界。",
-      "summaryEn": "The lancet. Healthy longevity. PubMed indexed article related to The Lancet Family.",
-      "reasonZh": "适合学习医学健康证据，但需要结合原文谨慎判断。",
-      "reasonEn": "Useful for studying medical evidence, but interpret with the original source.",
-      "source": "The lancet. Healthy longevity",
-      "sourceName": "The lancet. Healthy longevity",
-      "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28Lancet+%5Bjour%5D+OR+Lancet+Digital+Health+%5Bjour%5D+OR+Lancet+Global+Health+%5Bjour%5D+OR+Lancet+Public+Health+%5Bjour%5D+OR+Lancet+Healthy+Longevity+%5Bjour%5D+OR+Lancet+Regional+Health+%5Bjour%5D%29+AND+%28%22last+14+days%22%5BPDat%5D%29&retmode=json&retmax=12&sort=pub_date",
-      "sourceChannel": "health",
-      "fetchMethod": "PubMed API",
-      "foundAt": "PubMed / The lancet. Healthy longevity",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43008774/",
-      "publishedAt": "2026-12-05T09:04:28.229Z",
-      "dateLabel": "collected",
+      "id": "literature-literary-hub-0-lit-hub-weekly-november-30-december-4-2026",
+      "channel": "literature",
+      "type": "essay",
+      "title": "文学观察: Lit Hub Weekly: November 30 – December 4, 2026",
+      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "titleZh": "文学观察: Lit Hub Weekly: November 30 – December 4, 2026",
+      "titleEn": "Lit Hub Weekly: November 30 – December 4, 2026",
+      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "summaryEn": "Here are the 135 best covers of 2026, as chosen by 49 of our favorite book cover designers. | Lit Hub Design What Zora Neale Hurston would have thought The Cosby Show got wrong (and the class politics of classic",
+      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
+      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
+      "source": "Literary Hub",
+      "sourceName": "Literary Hub",
+      "sourceUrl": "https://lithub.com/feed/",
+      "sourceChannel": "literature",
+      "fetchMethod": "RSS",
+      "foundAt": "https://lithub.com/feed/",
+      "url": "https://lithub.com/lit-hub-weekly-november-30-december-4-2026/",
+      "publishedAt": "2026-12-05T11:30:52.000Z",
+      "dateLabel": "published",
       "tags": [
-        "柳叶刀",
-        "临床研究",
-        "最新文献"
+        "图书"
       ],
       "tagsZh": [
-        "柳叶刀",
-        "临床研究",
-        "最新文献"
+        "图书"
       ],
       "tagsEn": [
-        "The Lancet",
-        "clinical research",
-        "latest literature"
+        "books"
       ],
-      "credibility": "医学文献索引",
-      "credibilityZh": "顶级期刊：柳叶刀系列",
-      "credibilityEn": "Premier journal: The Lancet family",
-      "journal": "The lancet. Healthy longevity",
-      "sourceTier": "premier-journal",
-      "priority": 10,
+      "credibility": "文学文化来源",
+      "credibilityZh": "文学文化来源",
+      "credibilityEn": "Literary and cultural source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
       "sourceFormat": "article",
-      "studentLevel": "guided",
-      "estimatedMinutes": 15,
-      "learningActionZh": "先读中文导读，再重点查看摘要、研究对象和结论边界。",
-      "learningActionEn": "Read the guide first, then focus on the abstract, participants, and limits.",
-      "lifeCategory": "medical-evidence",
-      "lifeCategoryZh": "医学证据",
-      "lifeCategoryEn": "Medical evidence",
-      "lifeCategoryReasonZh": "适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。",
-      "lifeCategoryReasonEn": "Useful for disease, public health, and medical evidence, with careful interpretation.",
-      "lifeRelevanceZh": "适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for disease, public health, and medical evidence, with careful interpretation. For vocational college readers, use it as practical context for new developments in this field.",
+      "studentLevel": "easy",
+      "estimatedMinutes": 8,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "expression-reading",
+      "lifeCategoryZh": "阅读表达",
+      "lifeCategoryEn": "Reading and expression",
+      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
+      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
+      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
       "threePointsZh": [
-        "适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。",
-        "它来自 The lancet. Healthy longevity，不是随机生成的话题。",
-        "医学健康内容要看研究对象、样本和结论边界，不能直接当成个人诊断。"
+        "适合提升阅读、写作、表达、文化理解和文案能力。",
+        "它来自 Literary Hub，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
       ],
       "threePointsEn": [
-        "Useful for disease, public health, and medical evidence, with careful interpretation.",
-        "It comes from The lancet. Healthy longevity, not from an empty topic shell.",
-        "Check population, evidence type, and limits before applying it personally."
+        "Useful for reading, writing, communication, culture, and copywriting.",
+        "It comes from Literary Hub, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
       ],
-      "studentTakeawayZh": "先理解结论说了什么，再看它适不适合自己的年龄、身体情况和生活场景。遇到健康问题仍要咨询专业人员。",
-      "studentTakeawayEn": "Understand the claim first, then check whether it applies to your age, health status, and situation. For care decisions, ask a professional.",
-      "readOnSiteZh": "【站内导读】The lancet. Healthy longevity. PubMed indexed article related to The Lancet Family. 你可以先记住三件事：适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。；它来自 The lancet. Healthy longevity，不是随机生成的话题。；医学健康内容要看研究对象、样本和结论边界，不能直接当成个人诊断。。",
-      "readOnSiteEn": "[On-site guide] The lancet. Healthy longevity. PubMed indexed article related to The Lancet Family. First remember: Useful for disease, public health, and medical evidence, with careful interpretation.; It comes from The lancet. Healthy longevity, not from an empty topic shell.; Check population, evidence type, and limits before applying it personally..",
-      "originalExcerptZh": "The lancet. Healthy longevity. PubMed indexed article related to The Lancet Family.",
-      "originalExcerptEn": "The lancet. Healthy longevity. PubMed indexed article related to The Lancet Family.",
-      "useForZh": "适合做健康常识学习、课堂讨论、选题素材，不适合替代诊断。",
-      "useForEn": "Good for health literacy, class discussion, and topic selection, not diagnosis.",
-      "searchTextZh": "医学健康文献: Beyond chronological age: physical function and muscle health as clinically meaningful ageing clocks. 这条内容来自 The lancet. Healthy longevity，与 该领域的新进展 相关。阅读时请关注研究类型、样本量、适用人群和结论边界。 医学证据 适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。 适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】The lancet. Healthy longevity. PubMed indexed article related to The Lancet Family. 你可以先记住三件事：适合了解疾病、公共卫生和医学研究证据，但需要谨慎解读。；它来自 The lancet. Healthy longevity，不是随机生成的话题。；医学健康内容要看研究对象、样本和结论边界，不能直接当成个人诊断。。 先理解结论说了什么，再看它适不适合自己的年龄、身体情况和生活场景。遇到健康问题仍要咨询专业人员。 适合做健康常识学习、课堂讨论、选题素材，不适合替代诊断。 柳叶刀 临床研究 最新文献",
-      "searchTextEn": "Beyond chronological age: physical function and muscle health as clinically meaningful ageing clocks. The lancet. Healthy longevity. PubMed indexed article related to The Lancet Family. Medical evidence Useful for disease, public health, and medical evidence, with careful interpretation. Useful for disease, public health, and medical evidence, with careful interpretation. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] The lancet. Healthy longevity. PubMed indexed article related to The Lancet Family. First remember: Useful for disease, public health, and medical evidence, with careful interpretation.; It comes from The lancet. Healthy longevity, not from an empty topic shell.; Check population, evidence type, and limits before applying it personally.. Understand the claim first, then check whether it applies to your age, health status, and situation. For care decisions, ask a professional. Good for health literacy, class discussion, and topic selection, not diagnosis. The Lancet clinical research latest literature",
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】Here are the 135 best covers of 2026, as chosen by 49 of our favorite book cover designers. | Lit Hub Design What Zora Neale Hurston would have thought The Cosby Show got wrong (and the class politics of classic 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] Here are the 135 best covers of 2026, as chosen by 49 of our favorite book cover designers. | Lit Hub Design What Zora Neale Hurston would have thought The Cosby Show got wrong (and the class politics of classic First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "Here are the 135 best covers of 2026, as chosen by 49 of our favorite book cover designers. | Lit Hub Design What Zora Neale Hurston would have thought The Cosby Show got wrong (and the class politics of classic",
+      "originalExcerptEn": "Here are the 135 best covers of 2026, as chosen by 49 of our favorite book cover designers. | Lit Hub Design What Zora Neale Hurston would have thought The Cosby Show got wrong (and the class politics of classic",
+      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
+      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
+      "searchTextZh": "文学观察: Lit Hub Weekly: November 30 – December 4, 2026 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Here are the 135 best covers of 2026, as chosen by 49 of our favorite book cover designers. | Lit Hub Design What Zora Neale Hurston would have thought The Cosby Show got wrong (and the class politics of classic 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 图书",
+      "searchTextEn": "Lit Hub Weekly: November 30 – December 4, 2026 Here are the 135 best covers of 2026, as chosen by 49 of our favorite book cover designers. | Lit Hub Design What Zora Neale Hurston would have thought The Cosby Show got wrong (and the class politics of classic Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Here are the 135 best covers of 2026, as chosen by 49 of our favorite book cover designers. | Lit Hub Design What Zora Neale Hurston would have thought The Cosby Show got wrong (and the class politics of classic First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. books",
       "visual": {
-        "imageUrl": "/visuals/health.svg",
-        "altZh": "医学健康频道动态视觉图",
-        "altEn": "Medical Health animated visual"
+        "imageUrl": "/visuals/literature.svg",
+        "altZh": "文学频道动态视觉图",
+        "altEn": "Literature animated visual"
       },
       "highlight": true
     },
@@ -1052,7 +1127,7 @@
       "highlight": true
     },
     {
-      "id": "literature-literary-hub-0-lit-hub-daily-december-4-2026",
+      "id": "literature-literary-hub-1-lit-hub-daily-december-4-2026",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: Lit Hub Daily: December 4, 2026",
@@ -1202,7 +1277,7 @@
       "highlight": true
     },
     {
-      "id": "literature-literary-hub-1-matthew-salesses-on-the-universality-of-non-universality",
+      "id": "literature-literary-hub-2-matthew-salesses-on-the-universality-of-non-universality",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: Matthew Salesses on the Universality of Non-Universality",
@@ -1274,10 +1349,10 @@
         "altZh": "文学频道动态视觉图",
         "altEn": "Literature animated visual"
       },
-      "highlight": true
+      "highlight": false
     },
     {
-      "id": "literature-literary-hub-2-10-scenes-sadly-missing-from-the-new-pride-and-prejudice-adaptat",
+      "id": "literature-literary-hub-3-10-scenes-sadly-missing-from-the-new-pride-and-prejudice-adaptat",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: 10 Scenes (Sadly) Missing from the New Pride and Prejudice Adaptation",
@@ -1352,7 +1427,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-3-how-to-write-a-book-about-your-best-friend",
+      "id": "literature-literary-hub-4-how-to-write-a-book-about-your-best-friend",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: How To Write a Book About Your Best Friend",
@@ -1427,7 +1502,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-4-the-eight-year-old-in-me-takes-over-kate-dicamillo-and-chris-van",
+      "id": "literature-literary-hub-5-the-eight-year-old-in-me-takes-over-kate-dicamillo-and-chris-van",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: “The Eight-Year-Old in Me Takes Over”: Kate DiCamillo and Chris Van Dusen on Creating Mercy Watson",
@@ -1502,7 +1577,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-5-what-should-you-read-next-here-are-the-best-reviewed-books-of-th",
+      "id": "literature-literary-hub-6-what-should-you-read-next-here-are-the-best-reviewed-books-of-th",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: What Should You Read Next? Here Are the Best Reviewed Books of the Week",
@@ -1577,7 +1652,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-6-the-nun-who-predicted-the-demise-of-henry-viii-and-anne-boleyn-s",
+      "id": "literature-literary-hub-7-the-nun-who-predicted-the-demise-of-henry-viii-and-anne-boleyn-s",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: The Nun Who Predicted the Demise of Henry VIII and Anne Boleyn’s Marriage",
@@ -1644,81 +1719,6 @@
       "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
       "searchTextZh": "文学观察: The Nun Who Predicted the Demise of Henry VIII and Anne Boleyn’s Marriage 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】She was brought to him under the cloak of darkness, rushed to Canterbury on a starless night, trees outlining an inky path, adding to the thrill of the whole operation. The request had arrived in 1527, informing the par... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
       "searchTextEn": "The Nun Who Predicted the Demise of Henry VIII and Anne Boleyn’s Marriage She was brought to him under the cloak of darkness, rushed to Canterbury on a starless night, trees outlining an inky path, adding to the thrill of the whole operation. The request had arrived in 1527, informing the par... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] She was brought to him under the cloak of darkness, rushed to Canterbury on a starless night, trees outlining an inky path, adding to the thrill of the whole operation. The request had arrived in 1527, informing the par... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
-      "id": "literature-literary-hub-7-on-american-amnesia-in-the-wake-of-america-250",
-      "channel": "literature",
-      "type": "essay",
-      "title": "文学观察: On American Amnesia in the Wake of America 250",
-      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: On American Amnesia in the Wake of America 250",
-      "titleEn": "On American Amnesia in the Wake of America 250",
-      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "At breakfast at the La Quinta, where biscuits and gravy were served, and where the knowing deferential nature of the elderly Black waiter gave me an unnamable intimation of being in the South, I was reminded of some lin...",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Literary Hub",
-      "sourceName": "Literary Hub",
-      "sourceUrl": "https://lithub.com/feed/",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://lithub.com/feed/",
-      "url": "https://lithub.com/on-american-amnesia-in-the-wake-of-america-250/",
-      "publishedAt": "2026-12-04T08:10:32.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "文学"
-      ],
-      "tagsZh": [
-        "文学"
-      ],
-      "tagsEn": [
-        "literature"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "study-career",
-      "lifeCategoryZh": "学习就业",
-      "lifeCategoryEn": "Study and jobs",
-      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
-      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-        "它来自 Literary Hub，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for AI tools, study efficiency, job changes, and digital skills.",
-        "It comes from Literary Hub, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】At breakfast at the La Quinta, where biscuits and gravy were served, and where the knowing deferential nature of the elderly Black waiter gave me an unnamable intimation of being in the South, I was reminded of some lin... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] At breakfast at the La Quinta, where biscuits and gravy were served, and where the knowing deferential nature of the elderly Black waiter gave me an unnamable intimation of being in the South, I was reminded of some lin... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "At breakfast at the La Quinta, where biscuits and gravy were served, and where the knowing deferential nature of the elderly Black waiter gave me an unnamable intimation of being in the South, I was reminded of some lin...",
-      "originalExcerptEn": "At breakfast at the La Quinta, where biscuits and gravy were served, and where the knowing deferential nature of the elderly Black waiter gave me an unnamable intimation of being in the South, I was reminded of some lin...",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: On American Amnesia in the Wake of America 250 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】At breakfast at the La Quinta, where biscuits and gravy were served, and where the knowing deferential nature of the elderly Black waiter gave me an unnamable intimation of being in the South, I was reminded of some lin... 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
-      "searchTextEn": "On American Amnesia in the Wake of America 250 At breakfast at the La Quinta, where biscuits and gravy were served, and where the knowing deferential nature of the elderly Black waiter gave me an unnamable intimation of being in the South, I was reminded of some lin... Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] At breakfast at the La Quinta, where biscuits and gravy were served, and where the knowing deferential nature of the elderly Black waiter gave me an unnamable intimation of being in the South, I was reminded of some lin... First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
       "visual": {
         "imageUrl": "/visuals/literature.svg",
         "altZh": "文学频道动态视觉图",
@@ -2177,13 +2177,13 @@
       "highlight": false
     },
     {
-      "id": "literature-open-culture-3-you-can-t-see-everything-a-video-essay-on-nathan-fielder-s-eliza",
+      "id": "literature-open-culture-3-can-you-see-everything-a-video-essay-on-nathan-fielder-s-elizabe",
       "channel": "literature",
       "type": "news",
-      "title": "文学观察: You Can’t See Everything: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
+      "title": "文学观察: Can You See Everything?: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
       "summary": "这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: You Can’t See Everything: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
-      "titleEn": "You Can’t See Everything: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
+      "titleZh": "文学观察: Can You See Everything?: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
+      "titleEn": "Can You See Everything?: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
       "summaryZh": "这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
       "summaryEn": "In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Eli...",
       "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
@@ -2242,8 +2242,8 @@
       "originalExcerptEn": "In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Eli...",
       "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
       "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: You Can’t See Everything: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People 这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Eli... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Open Culture，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
-      "searchTextEn": "You Can’t See Everything: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Eli... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Eli... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Open Culture, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
+      "searchTextZh": "文学观察: Can You See Everything?: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People 这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Eli... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Open Culture，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
+      "searchTextEn": "Can You See Everything?: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Eli... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Eli... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Open Culture, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
       "visual": {
         "imageUrl": "/visuals/literature.svg",
         "altZh": "文学频道动态视觉图",
@@ -2420,7 +2420,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://news.mit.edu/topic/artificial-intelligence2",
-      "publishedAt": "2026-12-05T09:04:28.284Z",
+      "publishedAt": "2026-12-06T08:52:09.684Z",
       "dateLabel": "published",
       "tags": [
         "Agent",
@@ -2501,7 +2501,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://lithub.com/",
-      "publishedAt": "2026-12-05T09:04:28.284Z",
+      "publishedAt": "2026-12-06T08:52:09.684Z",
       "dateLabel": "published",
       "tags": [
         "文学批评",
@@ -2582,7 +2582,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sleep+metabolic+mental+health",
-      "publishedAt": "2026-12-05T09:04:28.284Z",
+      "publishedAt": "2026-12-06T08:52:09.684Z",
       "dateLabel": "published",
       "tags": [
         "睡眠",
@@ -2663,7 +2663,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-12-05T09:04:28.284Z",
+      "publishedAt": "2026-12-06T08:52:09.684Z",
       "dateLabel": "published",
       "tags": [
         "AI入门",
@@ -2744,7 +2744,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-12-05T09:04:28.284Z",
+      "publishedAt": "2026-12-06T08:52:09.684Z",
       "dateLabel": "published",
       "tags": [
         "健康科普",
