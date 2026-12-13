@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T15:35:50.831Z",
+  "generatedAt": "2026-12-13T14:26:47.231Z",
   "status": "live",
   "notices": [
     "医学健康内容仅供学习研究，不替代专业医疗建议。",
     "自动摘要用于快速筛选，请以原文链接为准。",
     "期刊全文受版权保护；本站仅整理公开题录、摘要线索与原始访问入口。",
-    "部分来源暂时不可用，已保留可展示内容。失败来源：arXiv Machine Learning: 403 Forbidden；WHO Health Topics: 404 Not Found；PubMed Sleep Health: 429 Too Many Requests"
+    "部分来源暂时不可用，已保留可展示内容。失败来源：arXiv AI: 403 Forbidden；arXiv Machine Learning: 403 Forbidden；WHO Health Topics: 404 Not Found"
   ],
   "languages": [
     "zh",
@@ -104,7 +104,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43148583/",
-      "publishedAt": "2026-12-12T15:35:50.779Z",
+      "publishedAt": "2026-12-13T14:26:47.049Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -185,7 +185,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143094/",
-      "publishedAt": "2026-12-12T15:35:50.779Z",
+      "publishedAt": "2026-12-13T14:26:47.049Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -266,7 +266,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43148585/",
-      "publishedAt": "2026-12-12T15:35:50.779Z",
+      "publishedAt": "2026-12-13T14:26:47.049Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -347,7 +347,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132087/",
-      "publishedAt": "2026-12-12T15:35:50.779Z",
+      "publishedAt": "2026-12-13T14:26:47.049Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -428,7 +428,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132086/",
-      "publishedAt": "2026-12-12T15:35:50.779Z",
+      "publishedAt": "2026-12-13T14:26:47.049Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -509,7 +509,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126166/",
-      "publishedAt": "2026-12-12T15:35:50.779Z",
+      "publishedAt": "2026-12-13T14:26:47.049Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -590,7 +590,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The Lancet. Global health",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43154165/",
-      "publishedAt": "2026-12-12T15:35:50.779Z",
+      "publishedAt": "2026-12-13T14:26:47.049Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -671,7 +671,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43118982/",
-      "publishedAt": "2026-12-12T15:35:50.779Z",
+      "publishedAt": "2026-12-13T14:26:47.049Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -752,7 +752,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43118981/",
-      "publishedAt": "2026-12-12T15:35:50.779Z",
+      "publishedAt": "2026-12-13T14:26:47.049Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -833,7 +833,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085384/",
-      "publishedAt": "2026-12-12T15:35:50.779Z",
+      "publishedAt": "2026-12-13T14:26:47.049Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -914,7 +914,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / The lancet. Healthy longevity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085383/",
-      "publishedAt": "2026-12-12T15:35:50.779Z",
+      "publishedAt": "2026-12-13T14:26:47.049Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -2420,7 +2420,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://news.mit.edu/topic/artificial-intelligence2",
-      "publishedAt": "2026-12-12T15:35:50.831Z",
+      "publishedAt": "2026-12-13T14:26:47.231Z",
       "dateLabel": "published",
       "tags": [
         "Agent",
@@ -2501,7 +2501,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://lithub.com/",
-      "publishedAt": "2026-12-12T15:35:50.831Z",
+      "publishedAt": "2026-12-13T14:26:47.231Z",
       "dateLabel": "published",
       "tags": [
         "文学批评",
@@ -2582,7 +2582,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sleep+metabolic+mental+health",
-      "publishedAt": "2026-12-12T15:35:50.831Z",
+      "publishedAt": "2026-12-13T14:26:47.231Z",
       "dateLabel": "published",
       "tags": [
         "睡眠",
@@ -2663,7 +2663,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-12-12T15:35:50.831Z",
+      "publishedAt": "2026-12-13T14:26:47.231Z",
       "dateLabel": "published",
       "tags": [
         "AI入门",
@@ -2744,7 +2744,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-12-12T15:35:50.831Z",
+      "publishedAt": "2026-12-13T14:26:47.231Z",
       "dateLabel": "published",
       "tags": [
         "健康科普",
