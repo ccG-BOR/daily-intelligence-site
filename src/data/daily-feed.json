@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T06:12:04.497Z",
+  "generatedAt": "2026-12-20T06:19:38.856Z",
   "status": "live",
   "notices": [
     "医学健康内容仅供学习研究，不替代专业医疗建议。",
     "自动摘要用于快速筛选，请以原文链接为准。",
     "期刊全文受版权保护；本站仅整理公开题录、摘要线索与原始访问入口。",
-    "部分来源暂时不可用，已保留可展示内容。失败来源：arXiv Machine Learning: 403 Forbidden；TED-Ed Technology: 503 Service Unavailable；WHO Health Topics: 404 Not Found"
+    "部分来源暂时不可用，已保留可展示内容。失败来源：arXiv AI: This operation was aborted；arXiv Machine Learning: 403 Forbidden；TED-Ed Technology: 503 Service Unavailable"
   ],
   "languages": [
     "zh",
@@ -104,7 +104,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205412/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -185,7 +185,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205411/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -266,7 +266,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205410/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -347,7 +347,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205409/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -428,7 +428,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205408/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -509,7 +509,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205407/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -590,7 +590,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205406/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -671,7 +671,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205405/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -752,7 +752,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205404/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -833,7 +833,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205403/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -914,7 +914,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205402/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -995,7 +995,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205401/",
-      "publishedAt": "2026-12-19T06:12:04.317Z",
+      "publishedAt": "2026-12-20T06:19:38.807Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -1058,7 +1058,82 @@
       "highlight": true
     },
     {
-      "id": "literature-literary-hub-0-here-s-what-s-making-us-happy-this-week",
+      "id": "literature-literary-hub-0-lit-hub-weekly-december-14-18-2026",
+      "channel": "literature",
+      "type": "essay",
+      "title": "文学观察: Lit Hub Weekly: December 14 – 18, 2026",
+      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "titleZh": "文学观察: Lit Hub Weekly: December 14 – 18, 2026",
+      "titleEn": "Lit Hub Weekly: December 14 – 18, 2026",
+      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
+      "summaryEn": "Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they’re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub",
+      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
+      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
+      "source": "Literary Hub",
+      "sourceName": "Literary Hub",
+      "sourceUrl": "https://lithub.com/feed/",
+      "sourceChannel": "literature",
+      "fetchMethod": "RSS",
+      "foundAt": "https://lithub.com/feed/",
+      "url": "https://lithub.com/lit-hub-weekly-december-14-18-2026/",
+      "publishedAt": "2026-12-19T11:30:50.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "图书"
+      ],
+      "tagsZh": [
+        "图书"
+      ],
+      "tagsEn": [
+        "books"
+      ],
+      "credibility": "文学文化来源",
+      "credibilityZh": "文学文化来源",
+      "credibilityEn": "Literary and cultural source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "article",
+      "studentLevel": "easy",
+      "estimatedMinutes": 8,
+      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
+      "learningActionEn": "A quick read for building a foundation for today.",
+      "lifeCategory": "expression-reading",
+      "lifeCategoryZh": "阅读表达",
+      "lifeCategoryEn": "Reading and expression",
+      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
+      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
+      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
+      "threePointsZh": [
+        "适合提升阅读、写作、表达、文化理解和文案能力。",
+        "它来自 Literary Hub，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for reading, writing, communication, culture, and copywriting.",
+        "It comes from Literary Hub, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they’re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they’re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they’re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub",
+      "originalExcerptEn": "Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they’re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub",
+      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
+      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
+      "searchTextZh": "文学观察: Lit Hub Weekly: December 14 – 18, 2026 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they’re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 图书",
+      "searchTextEn": "Lit Hub Weekly: December 14 – 18, 2026 Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they’re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they’re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. books",
+      "visual": {
+        "imageUrl": "/visuals/literature.svg",
+        "altZh": "文学频道动态视觉图",
+        "altEn": "Literature animated visual"
+      },
+      "highlight": true
+    },
+    {
+      "id": "literature-literary-hub-1-here-s-what-s-making-us-happy-this-week",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: Here’s what’s making us happy this week.",
@@ -1208,7 +1283,7 @@
       "highlight": true
     },
     {
-      "id": "literature-literary-hub-1-lit-hub-daily-december-18-2026",
+      "id": "literature-literary-hub-2-lit-hub-daily-december-18-2026",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: Lit Hub Daily: December 18, 2026",
@@ -1280,10 +1355,10 @@
         "altZh": "文学频道动态视觉图",
         "altEn": "Literature animated visual"
       },
-      "highlight": true
+      "highlight": false
     },
     {
-      "id": "literature-literary-hub-2-the-award-winning-novels-of-2026",
+      "id": "literature-literary-hub-3-the-award-winning-novels-of-2026",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: The Award-Winning Novels of 2026",
@@ -1436,7 +1511,7 @@
       "highlight": true
     },
     {
-      "id": "literature-literary-hub-3-14-great-queer-books-from-2026",
+      "id": "literature-literary-hub-4-14-great-queer-books-from-2026",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: 14 Great Queer Books from 2026",
@@ -1511,7 +1586,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-4-five-great-parenting-books-that-go-beyond-how-to",
+      "id": "literature-literary-hub-5-five-great-parenting-books-that-go-beyond-how-to",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: Five Great Parenting Books That Go Beyond “How To”",
@@ -1586,7 +1661,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-5-why-a-confederacy-of-dunces-remains-more-relevant-than-ever",
+      "id": "literature-literary-hub-6-why-a-confederacy-of-dunces-remains-more-relevant-than-ever",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: Why A Confederacy of Dunces Remains More Relevant Than Ever",
@@ -1661,7 +1736,7 @@
       "highlight": false
     },
     {
-      "id": "literature-literary-hub-6-how-and-why-to-stay-grounded-when-making-art",
+      "id": "literature-literary-hub-7-how-and-why-to-stay-grounded-when-making-art",
       "channel": "literature",
       "type": "essay",
       "title": "文学观察: How (and Why) to Stay Grounded When Making Art",
@@ -1728,81 +1803,6 @@
       "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
       "searchTextZh": "文学观察: How (and Why) to Stay Grounded When Making Art 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In life we are inevitably navigating transitions. In getting from A to B, our focus is often on where we want to be in B. But ultimately, life i... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
       "searchTextEn": "How (and Why) to Stay Grounded When Making Art This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In life we are inevitably navigating transitions. In getting from A to B, our focus is often on where we want to be in B. But ultimately, life i... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. In life we are inevitably navigating transitions. In getting from A to B, our focus is often on where we want to be in B. But ultimately, life i... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
-      "id": "literature-literary-hub-7-how-do-you-write-a-book-about-a-movie",
-      "channel": "literature",
-      "type": "essay",
-      "title": "文学观察: How Do You Write a Book About a Movie?",
-      "summary": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: How Do You Write a Book About a Movie?",
-      "titleEn": "How Do You Write a Book About a Movie?",
-      "summaryZh": "这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "How do you translate one art form into the language of another? The Timecodes: Movies Minute-by-Minute series of books provides one answer to this question: by breaking down a given film to its individual minutes and us...",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Literary Hub",
-      "sourceName": "Literary Hub",
-      "sourceUrl": "https://lithub.com/feed/",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://lithub.com/feed/",
-      "url": "https://lithub.com/how-do-you-write-a-book-about-a-movie/",
-      "publishedAt": "2026-12-18T08:20:48.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "图书"
-      ],
-      "tagsZh": [
-        "图书"
-      ],
-      "tagsEn": [
-        "books"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "expression-reading",
-      "lifeCategoryZh": "阅读表达",
-      "lifeCategoryEn": "Reading and expression",
-      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
-      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
-      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合提升阅读、写作、表达、文化理解和文案能力。",
-        "它来自 Literary Hub，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for reading, writing, communication, culture, and copywriting.",
-        "It comes from Literary Hub, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】How do you translate one art form into the language of another? The Timecodes: Movies Minute-by-Minute series of books provides one answer to this question: by breaking down a given film to its individual minutes and us... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] How do you translate one art form into the language of another? The Timecodes: Movies Minute-by-Minute series of books provides one answer to this question: by breaking down a given film to its individual minutes and us... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "How do you translate one art form into the language of another? The Timecodes: Movies Minute-by-Minute series of books provides one answer to this question: by breaking down a given film to its individual minutes and us...",
-      "originalExcerptEn": "How do you translate one art form into the language of another? The Timecodes: Movies Minute-by-Minute series of books provides one answer to this question: by breaking down a given film to its individual minutes and us...",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: How Do You Write a Book About a Movie? 这条内容来自 Literary Hub，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】How do you translate one art form into the language of another? The Timecodes: Movies Minute-by-Minute series of books provides one answer to this question: by breaking down a given film to its individual minutes and us... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Literary Hub，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 图书",
-      "searchTextEn": "How Do You Write a Book About a Movie? How do you translate one art form into the language of another? The Timecodes: Movies Minute-by-Minute series of books provides one answer to this question: by breaking down a given film to its individual minutes and us... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] How do you translate one art form into the language of another? The Timecodes: Movies Minute-by-Minute series of books provides one answer to this question: by breaking down a given film to its individual minutes and us... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Literary Hub, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. books",
       "visual": {
         "imageUrl": "/visuals/literature.svg",
         "altZh": "文学频道动态视觉图",
@@ -2432,7 +2432,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://news.mit.edu/topic/artificial-intelligence2",
-      "publishedAt": "2026-12-19T06:12:04.496Z",
+      "publishedAt": "2026-12-20T06:19:38.855Z",
       "dateLabel": "published",
       "tags": [
         "Agent",
@@ -2513,7 +2513,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://lithub.com/",
-      "publishedAt": "2026-12-19T06:12:04.496Z",
+      "publishedAt": "2026-12-20T06:19:38.855Z",
       "dateLabel": "published",
       "tags": [
         "文学批评",
@@ -2594,7 +2594,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sleep+metabolic+mental+health",
-      "publishedAt": "2026-12-19T06:12:04.496Z",
+      "publishedAt": "2026-12-20T06:19:38.855Z",
       "dateLabel": "published",
       "tags": [
         "睡眠",
@@ -2675,7 +2675,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-12-19T06:12:04.496Z",
+      "publishedAt": "2026-12-20T06:19:38.855Z",
       "dateLabel": "published",
       "tags": [
         "AI入门",
@@ -2756,7 +2756,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-12-19T06:12:04.496Z",
+      "publishedAt": "2026-12-20T06:19:38.855Z",
       "dateLabel": "published",
       "tags": [
         "健康科普",
