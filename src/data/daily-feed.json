@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T06:19:38.856Z",
+  "generatedAt": "2026-12-21T07:16:26.751Z",
   "status": "live",
   "notices": [
     "医学健康内容仅供学习研究，不替代专业医疗建议。",
     "自动摘要用于快速筛选，请以原文链接为准。",
     "期刊全文受版权保护；本站仅整理公开题录、摘要线索与原始访问入口。",
-    "部分来源暂时不可用，已保留可展示内容。失败来源：arXiv AI: This operation was aborted；arXiv Machine Learning: 403 Forbidden；TED-Ed Technology: 503 Service Unavailable"
+    "部分来源暂时不可用，已保留可展示内容。失败来源：arXiv AI: This operation was aborted；arXiv Machine Learning: 403 Forbidden；WHO Health Topics: 404 Not Found"
   ],
   "languages": [
     "zh",
@@ -104,7 +104,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205412/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -185,7 +185,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205411/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -266,7 +266,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205410/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -347,7 +347,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205409/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -428,7 +428,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205408/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -509,7 +509,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205407/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -590,7 +590,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205406/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -671,7 +671,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205405/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -752,7 +752,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205404/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -833,7 +833,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205403/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -914,7 +914,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205402/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -995,7 +995,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205401/",
-      "publishedAt": "2026-12-20T06:19:38.807Z",
+      "publishedAt": "2026-12-21T07:16:26.567Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -1811,6 +1811,81 @@
       "highlight": false
     },
     {
+      "id": "ai-ted-ed-technology-1-why-does-a-microphone-go-eeeeeeeeeeee-shannon-odell",
+      "channel": "ai",
+      "type": "video",
+      "title": "AI研究: Why does a microphone go eeeEEEeeeeEE? - Shannon Odell",
+      "summary": "这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
+      "titleZh": "AI研究: Why does a microphone go eeeEEEeeeeEE? - Shannon Odell",
+      "titleEn": "Why does a microphone go eeeEEEeeeeEE? - Shannon Odell",
+      "summaryZh": "这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
+      "summaryEn": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "reasonZh": "适合先通过画面和讲解建立概念，再进入更深的阅读。",
+      "reasonEn": "A visual starting point for understanding the topic before deeper reading.",
+      "source": "TED-Ed Technology",
+      "sourceName": "TED-Ed Technology",
+      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsooa4yRKGN_zEE8iknghZA",
+      "sourceChannel": "ai",
+      "fetchMethod": "YouTube public feed",
+      "foundAt": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsooa4yRKGN_zEE8iknghZA",
+      "url": "https://www.youtube.com/watch?v=j2IWjZe09q8",
+      "publishedAt": "2026-12-17T22:47:02.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "AI"
+      ],
+      "tagsZh": [
+        "AI"
+      ],
+      "tagsEn": [
+        "AI"
+      ],
+      "credibility": "公开资讯来源",
+      "credibilityZh": "公开资讯来源",
+      "credibilityEn": "Open information source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "video",
+      "studentLevel": "intro",
+      "estimatedMinutes": 12,
+      "learningActionZh": "先看视频了解概念，再打开原始链接延伸阅读。",
+      "learningActionEn": "Watch first for the concept, then use the original link to explore further.",
+      "lifeCategory": "study-career",
+      "lifeCategoryZh": "学习就业",
+      "lifeCategoryEn": "Study and jobs",
+      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
+      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“数据与证据”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for data and evidence.",
+      "threePointsZh": [
+        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+        "它来自 TED-Ed Technology，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for AI tools, study efficiency, job changes, and digital skills.",
+        "It comes from TED-Ed Technology, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】This item comes from an open AI source. Read the original for methods, data, and limitations. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 TED-Ed Technology，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] This item comes from an open AI source. Read the original for methods, data, and limitations. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from TED-Ed Technology, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "originalExcerptEn": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "useForZh": "适合做 AI 工具观察、课程展示、就业技能和数字素养积累。",
+      "useForEn": "Good for AI tool awareness, class presentation, employability skills, and digital literacy.",
+      "searchTextZh": "AI研究: Why does a microphone go eeeEEEeeeeEE? - Shannon Odell 这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“数据与证据”相关的生活、学习或职业判断材料。 【站内导读】This item comes from an open AI source. Read the original for methods, data, and limitations. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 TED-Ed Technology，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做 AI 工具观察、课程展示、就业技能和数字素养积累。 AI",
+      "searchTextEn": "Why does a microphone go eeeEEEeeeeEE? - Shannon Odell This item comes from an open AI source. Read the original for methods, data, and limitations. Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for data and evidence. [On-site guide] This item comes from an open AI source. Read the original for methods, data, and limitations. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from TED-Ed Technology, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for AI tool awareness, class presentation, employability skills, and digital literacy. AI",
+      "visual": {
+        "imageUrl": "/visuals/ai.svg",
+        "altZh": "AI频道动态视觉图",
+        "altEn": "AI animated visual"
+      },
+      "highlight": true
+    },
+    {
       "id": "ai-mit-ai-news-1-to-adapt-an-ai-model-to-a-small-device-keep-its-training-notes-concise",
       "channel": "ai",
       "type": "news",
@@ -1878,6 +1953,81 @@
       "useForEn": "Good for AI tool awareness, class presentation, employability skills, and digital literacy.",
       "searchTextZh": "AI研究: To adapt an AI model to a small device, keep its training notes concise 这条内容来自 MIT AI News，主题聚焦 该领域的新进展。建议重点查看原文中的方法、数据来源、评估指标和应用边界。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 MIT AI News，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做 AI 工具观察、课程展示、就业技能和数字素养积累。 AI",
       "searchTextEn": "To adapt an AI model to a small device, keep its training notes concise AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power. Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from MIT AI News, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for AI tool awareness, class presentation, employability skills, and digital literacy. AI",
+      "visual": {
+        "imageUrl": "/visuals/ai.svg",
+        "altZh": "AI频道动态视觉图",
+        "altEn": "AI animated visual"
+      },
+      "highlight": true
+    },
+    {
+      "id": "ai-ted-ed-technology-0-why-is-it-so-hard-to-solve-world-hunger-stephanie-h-smith",
+      "channel": "ai",
+      "type": "video",
+      "title": "AI研究: Why is it so hard to solve world hunger? - Stephanie H. Smith",
+      "summary": "这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
+      "titleZh": "AI研究: Why is it so hard to solve world hunger? - Stephanie H. Smith",
+      "titleEn": "Why is it so hard to solve world hunger? - Stephanie H. Smith",
+      "summaryZh": "这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
+      "summaryEn": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "reasonZh": "适合先通过画面和讲解建立概念，再进入更深的阅读。",
+      "reasonEn": "A visual starting point for understanding the topic before deeper reading.",
+      "source": "TED-Ed Technology",
+      "sourceName": "TED-Ed Technology",
+      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsooa4yRKGN_zEE8iknghZA",
+      "sourceChannel": "ai",
+      "fetchMethod": "YouTube public feed",
+      "foundAt": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsooa4yRKGN_zEE8iknghZA",
+      "url": "https://www.youtube.com/watch?v=Jt-18xu2hGg",
+      "publishedAt": "2026-12-17T16:12:40.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "AI"
+      ],
+      "tagsZh": [
+        "AI"
+      ],
+      "tagsEn": [
+        "AI"
+      ],
+      "credibility": "公开资讯来源",
+      "credibilityZh": "公开资讯来源",
+      "credibilityEn": "Open information source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "video",
+      "studentLevel": "intro",
+      "estimatedMinutes": 12,
+      "learningActionZh": "先看视频了解概念，再打开原始链接延伸阅读。",
+      "learningActionEn": "Watch first for the concept, then use the original link to explore further.",
+      "lifeCategory": "study-career",
+      "lifeCategoryZh": "学习就业",
+      "lifeCategoryEn": "Study and jobs",
+      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
+      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“数据与证据”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for data and evidence.",
+      "threePointsZh": [
+        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+        "它来自 TED-Ed Technology，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for AI tools, study efficiency, job changes, and digital skills.",
+        "It comes from TED-Ed Technology, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】This item comes from an open AI source. Read the original for methods, data, and limitations. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 TED-Ed Technology，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] This item comes from an open AI source. Read the original for methods, data, and limitations. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from TED-Ed Technology, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "originalExcerptEn": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "useForZh": "适合做 AI 工具观察、课程展示、就业技能和数字素养积累。",
+      "useForEn": "Good for AI tool awareness, class presentation, employability skills, and digital literacy.",
+      "searchTextZh": "AI研究: Why is it so hard to solve world hunger? - Stephanie H. Smith 这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“数据与证据”相关的生活、学习或职业判断材料。 【站内导读】This item comes from an open AI source. Read the original for methods, data, and limitations. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 TED-Ed Technology，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做 AI 工具观察、课程展示、就业技能和数字素养积累。 AI",
+      "searchTextEn": "Why is it so hard to solve world hunger? - Stephanie H. Smith This item comes from an open AI source. Read the original for methods, data, and limitations. Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for data and evidence. [On-site guide] This item comes from an open AI source. Read the original for methods, data, and limitations. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from TED-Ed Technology, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for AI tool awareness, class presentation, employability skills, and digital literacy. AI",
       "visual": {
         "imageUrl": "/visuals/ai.svg",
         "altZh": "AI频道动态视觉图",
@@ -1959,6 +2109,81 @@
         "altEn": "Literature animated visual"
       },
       "highlight": true
+    },
+    {
+      "id": "ai-ted-ed-technology-3-the-mystery-behind-one-of-the-world-s-deadliest-diseases-cella-wrig",
+      "channel": "ai",
+      "type": "video",
+      "title": "AI研究: The mystery behind one of the world’s deadliest diseases - Cella Wright",
+      "summary": "这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
+      "titleZh": "AI研究: The mystery behind one of the world’s deadliest diseases - Cella Wright",
+      "titleEn": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
+      "summaryZh": "这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
+      "summaryEn": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "reasonZh": "适合先通过画面和讲解建立概念，再进入更深的阅读。",
+      "reasonEn": "A visual starting point for understanding the topic before deeper reading.",
+      "source": "TED-Ed Technology",
+      "sourceName": "TED-Ed Technology",
+      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsooa4yRKGN_zEE8iknghZA",
+      "sourceChannel": "ai",
+      "fetchMethod": "YouTube public feed",
+      "foundAt": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsooa4yRKGN_zEE8iknghZA",
+      "url": "https://www.youtube.com/watch?v=y5uNG-0_HpA",
+      "publishedAt": "2026-12-16T17:22:51.000Z",
+      "dateLabel": "published",
+      "tags": [
+        "AI"
+      ],
+      "tagsZh": [
+        "AI"
+      ],
+      "tagsEn": [
+        "AI"
+      ],
+      "credibility": "公开资讯来源",
+      "credibilityZh": "公开资讯来源",
+      "credibilityEn": "Open information source",
+      "journal": "",
+      "sourceTier": "open-source",
+      "priority": 0,
+      "sourceFormat": "video",
+      "studentLevel": "intro",
+      "estimatedMinutes": 12,
+      "learningActionZh": "先看视频了解概念，再打开原始链接延伸阅读。",
+      "learningActionEn": "Watch first for the concept, then use the original link to explore further.",
+      "lifeCategory": "study-career",
+      "lifeCategoryZh": "学习就业",
+      "lifeCategoryEn": "Study and jobs",
+      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
+      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“数据与证据”相关的生活、学习或职业判断材料。",
+      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for data and evidence.",
+      "threePointsZh": [
+        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
+        "它来自 TED-Ed Technology，不是随机生成的话题。",
+        "先看摘要和来源，再决定是否打开原文继续读。"
+      ],
+      "threePointsEn": [
+        "Useful for AI tools, study efficiency, job changes, and digital skills.",
+        "It comes from TED-Ed Technology, not from an empty topic shell.",
+        "Read the summary and source before opening the original."
+      ],
+      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
+      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
+      "readOnSiteZh": "【站内导读】This item comes from an open AI source. Read the original for methods, data, and limitations. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 TED-Ed Technology，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
+      "readOnSiteEn": "[On-site guide] This item comes from an open AI source. Read the original for methods, data, and limitations. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from TED-Ed Technology, not from an empty topic shell.; Read the summary and source before opening the original..",
+      "originalExcerptZh": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "originalExcerptEn": "This item comes from an open AI source. Read the original for methods, data, and limitations.",
+      "useForZh": "适合做 AI 工具观察、课程展示、就业技能和数字素养积累。",
+      "useForEn": "Good for AI tool awareness, class presentation, employability skills, and digital literacy.",
+      "searchTextZh": "AI研究: The mystery behind one of the world’s deadliest diseases - Cella Wright 这条内容来自 TED-Ed Technology，主题聚焦 数据与证据。建议重点查看原文中的方法、数据来源、评估指标和应用边界。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“数据与证据”相关的生活、学习或职业判断材料。 【站内导读】This item comes from an open AI source. Read the original for methods, data, and limitations. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 TED-Ed Technology，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做 AI 工具观察、课程展示、就业技能和数字素养积累。 AI",
+      "searchTextEn": "The mystery behind one of the world’s deadliest diseases - Cella Wright This item comes from an open AI source. Read the original for methods, data, and limitations. Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for data and evidence. [On-site guide] This item comes from an open AI source. Read the original for methods, data, and limitations. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from TED-Ed Technology, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for AI tool awareness, class presentation, employability skills, and digital literacy. AI",
+      "visual": {
+        "imageUrl": "/visuals/ai.svg",
+        "altZh": "AI频道动态视觉图",
+        "altEn": "AI animated visual"
+      },
+      "highlight": false
     },
     {
       "id": "literature-open-culture-2-the-world-s-oldest-known-book-on-recreational-origami-discover-a",
@@ -2189,231 +2414,6 @@
       "highlight": false
     },
     {
-      "id": "literature-open-culture-5-the-glossary-universal-studios-gave-out-to-the-first-audiences-o",
-      "channel": "literature",
-      "type": "news",
-      "title": "文学观察: The Glossary Universal Studios Gave Out to the First Audiences of David Lynch’s Dune (1984)",
-      "summary": "这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: The Glossary Universal Studios Gave Out to the First Audiences of David Lynch’s Dune (1984)",
-      "titleEn": "The Glossary Universal Studios Gave Out to the First Audiences of David Lynch’s Dune (1984)",
-      "summaryZh": "这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "Next to Star Wars, David Lynch’s Dune was one of my very first introductions to great science fiction filmmaking, and my first introduction to David Lynch. My sci-fi-loving father and I watched it over and over, along w...",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Open Culture",
-      "sourceName": "Open Culture",
-      "sourceUrl": "https://www.openculture.com/feed",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://www.openculture.com/feed",
-      "url": "https://www.openculture.com/2026/12/dune-glossary-1984.html",
-      "publishedAt": "2026-12-15T09:00:21.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "文学"
-      ],
-      "tagsZh": [
-        "文学"
-      ],
-      "tagsEn": [
-        "literature"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "expression-reading",
-      "lifeCategoryZh": "阅读表达",
-      "lifeCategoryEn": "Reading and expression",
-      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
-      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
-      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合提升阅读、写作、表达、文化理解和文案能力。",
-        "它来自 Open Culture，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for reading, writing, communication, culture, and copywriting.",
-        "It comes from Open Culture, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】Next to Star Wars, David Lynch’s Dune was one of my very first introductions to great science fiction filmmaking, and my first introduction to David Lynch. My sci-fi-loving father and I watched it over and over, along w... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Open Culture，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] Next to Star Wars, David Lynch’s Dune was one of my very first introductions to great science fiction filmmaking, and my first introduction to David Lynch. My sci-fi-loving father and I watched it over and over, along w... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Open Culture, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "Next to Star Wars, David Lynch’s Dune was one of my very first introductions to great science fiction filmmaking, and my first introduction to David Lynch. My sci-fi-loving father and I watched it over and over, along w...",
-      "originalExcerptEn": "Next to Star Wars, David Lynch’s Dune was one of my very first introductions to great science fiction filmmaking, and my first introduction to David Lynch. My sci-fi-loving father and I watched it over and over, along w...",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: The Glossary Universal Studios Gave Out to the First Audiences of David Lynch’s Dune (1984) 这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Next to Star Wars, David Lynch’s Dune was one of my very first introductions to great science fiction filmmaking, and my first introduction to David Lynch. My sci-fi-loving father and I watched it over and over, along w... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Open Culture，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
-      "searchTextEn": "The Glossary Universal Studios Gave Out to the First Audiences of David Lynch’s Dune (1984) Next to Star Wars, David Lynch’s Dune was one of my very first introductions to great science fiction filmmaking, and my first introduction to David Lynch. My sci-fi-loving father and I watched it over and over, along w... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Next to Star Wars, David Lynch’s Dune was one of my very first introductions to great science fiction filmmaking, and my first introduction to David Lynch. My sci-fi-loving father and I watched it over and over, along w... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Open Culture, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
-      "id": "ai-mit-ai-news-2-dan-huttenlocher-to-step-down-as-dean-of-the-mit-schwarzman-college-of-co",
-      "channel": "ai",
-      "type": "news",
-      "title": "AI研究: Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-      "summary": "这条内容来自 MIT AI News，主题聚焦 该领域的新进展。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
-      "titleZh": "AI研究: Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-      "titleEn": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-      "summaryZh": "这条内容来自 MIT AI News，主题聚焦 该领域的新进展。建议重点查看原文中的方法、数据来源、评估指标和应用边界。",
-      "summaryEn": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
-      "reasonZh": "适合了解 AI 技术从研究走向产品的趋势。",
-      "reasonEn": "Useful for understanding how AI moves from research into products.",
-      "source": "MIT AI News",
-      "sourceName": "MIT AI News",
-      "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2",
-      "sourceChannel": "ai",
-      "fetchMethod": "RSS",
-      "foundAt": "https://news.mit.edu/rss/topic/artificial-intelligence2",
-      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "AI"
-      ],
-      "tagsZh": [
-        "AI"
-      ],
-      "tagsEn": [
-        "AI"
-      ],
-      "credibility": "公开资讯来源",
-      "credibilityZh": "公开资讯来源",
-      "credibilityEn": "Open information source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 6,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "study-career",
-      "lifeCategoryZh": "学习就业",
-      "lifeCategoryEn": "Study and jobs",
-      "lifeCategoryReasonZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-      "lifeCategoryReasonEn": "Useful for AI tools, study efficiency, job changes, and digital skills.",
-      "lifeRelevanceZh": "适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合用来理解 AI 工具、学习效率、职业变化和数字技能。",
-        "它来自 MIT AI News，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for AI tools, study efficiency, job changes, and digital skills.",
-        "It comes from MIT AI News, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 MIT AI News，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from MIT AI News, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
-      "originalExcerptEn": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
-      "useForZh": "适合做 AI 工具观察、课程展示、就业技能和数字素养积累。",
-      "useForEn": "Good for AI tool awareness, class presentation, employability skills, and digital literacy.",
-      "searchTextZh": "AI研究: Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing 这条内容来自 MIT AI News，主题聚焦 该领域的新进展。建议重点查看原文中的方法、数据来源、评估指标和应用边界。 学习就业 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 适合用来理解 AI 工具、学习效率、职业变化和数字技能。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute. 你可以先记住三件事：适合用来理解 AI 工具、学习效率、职业变化和数字技能。；它来自 MIT AI News，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做 AI 工具观察、课程展示、就业技能和数字素养积累。 AI",
-      "searchTextEn": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute. Study and jobs Useful for AI tools, study efficiency, job changes, and digital skills. Useful for AI tools, study efficiency, job changes, and digital skills. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute. First remember: Useful for AI tools, study efficiency, job changes, and digital skills.; It comes from MIT AI News, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for AI tool awareness, class presentation, employability skills, and digital literacy. AI",
-      "visual": {
-        "imageUrl": "/visuals/ai.svg",
-        "altZh": "AI频道动态视觉图",
-        "altEn": "AI animated visual"
-      },
-      "highlight": false
-    },
-    {
-      "id": "literature-open-culture-6-what-the-odyssey-s-awkward-editing-reveals-about-christopher-nol",
-      "channel": "literature",
-      "type": "news",
-      "title": "文学观察: What The Odyssey’s Awkward Editing Reveals About Christopher Nolan’s Artistic Ambition",
-      "summary": "这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "titleZh": "文学观察: What The Odyssey’s Awkward Editing Reveals About Christopher Nolan’s Artistic Ambition",
-      "titleEn": "What The Odyssey’s Awkward Editing Reveals About Christopher Nolan’s Artistic Ambition",
-      "summaryZh": "这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。",
-      "summaryEn": "Everyone’s a critic, especially on the internet. Though it’s never been easier to find opinions on a given movie, the knowledge backing those opinions is never guaranteed. Even in the golden age of the salaried reviewer...",
-      "reasonZh": "适合发现文学研究、出版和文化讨论的新线索。",
-      "reasonEn": "Useful for discovering new leads in literary research, publishing, and cultural debate.",
-      "source": "Open Culture",
-      "sourceName": "Open Culture",
-      "sourceUrl": "https://www.openculture.com/feed",
-      "sourceChannel": "literature",
-      "fetchMethod": "RSS",
-      "foundAt": "https://www.openculture.com/feed",
-      "url": "https://www.openculture.com/2026/12/what-the-odysseys-awkward-editing-reveals-about-christopher-nolans-artistic-ambition.html",
-      "publishedAt": "2026-12-14T10:00:43.000Z",
-      "dateLabel": "published",
-      "tags": [
-        "文学"
-      ],
-      "tagsZh": [
-        "文学"
-      ],
-      "tagsEn": [
-        "literature"
-      ],
-      "credibility": "文学文化来源",
-      "credibilityZh": "文学文化来源",
-      "credibilityEn": "Literary and cultural source",
-      "journal": "",
-      "sourceTier": "open-source",
-      "priority": 0,
-      "sourceFormat": "article",
-      "studentLevel": "easy",
-      "estimatedMinutes": 8,
-      "learningActionZh": "适合快速阅读，用于建立当天的基础认识。",
-      "learningActionEn": "A quick read for building a foundation for today.",
-      "lifeCategory": "expression-reading",
-      "lifeCategoryZh": "阅读表达",
-      "lifeCategoryEn": "Reading and expression",
-      "lifeCategoryReasonZh": "适合提升阅读、写作、表达、文化理解和文案能力。",
-      "lifeCategoryReasonEn": "Useful for reading, writing, communication, culture, and copywriting.",
-      "lifeRelevanceZh": "适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。",
-      "lifeRelevanceEn": "Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field.",
-      "threePointsZh": [
-        "适合提升阅读、写作、表达、文化理解和文案能力。",
-        "它来自 Open Culture，不是随机生成的话题。",
-        "先看摘要和来源，再决定是否打开原文继续读。"
-      ],
-      "threePointsEn": [
-        "Useful for reading, writing, communication, culture, and copywriting.",
-        "It comes from Open Culture, not from an empty topic shell.",
-        "Read the summary and source before opening the original."
-      ],
-      "studentTakeawayZh": "先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。",
-      "studentTakeawayEn": "Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword.",
-      "readOnSiteZh": "【站内导读】Everyone’s a critic, especially on the internet. Though it’s never been easier to find opinions on a given movie, the knowledge backing those opinions is never guaranteed. Even in the golden age of the salaried reviewer... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Open Culture，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。",
-      "readOnSiteEn": "[On-site guide] Everyone’s a critic, especially on the internet. Though it’s never been easier to find opinions on a given movie, the knowledge backing those opinions is never guaranteed. Even in the golden age of the salaried reviewer... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Open Culture, not from an empty topic shell.; Read the summary and source before opening the original..",
-      "originalExcerptZh": "Everyone’s a critic, especially on the internet. Though it’s never been easier to find opinions on a given movie, the knowledge backing those opinions is never guaranteed. Even in the golden age of the salaried reviewer...",
-      "originalExcerptEn": "Everyone’s a critic, especially on the internet. Though it’s never been easier to find opinions on a given movie, the knowledge backing those opinions is never guaranteed. Even in the golden age of the salaried reviewer...",
-      "useForZh": "适合做阅读笔记、写作素材、表达训练和文化话题积累。",
-      "useForEn": "Good for reading notes, writing material, communication practice, and culture topics.",
-      "searchTextZh": "文学观察: What The Odyssey’s Awkward Editing Reveals About Christopher Nolan’s Artistic Ambition 这条内容来自 Open Culture，可作为文学研究、出版动态或文化讨论的阅读线索。建议结合原文判断材料价值。 阅读表达 适合提升阅读、写作、表达、文化理解和文案能力。 适合提升阅读、写作、表达、文化理解和文案能力。 对大专生来说，可以把它当作“该领域的新进展”相关的生活、学习或职业判断材料。 【站内导读】Everyone’s a critic, especially on the internet. Though it’s never been easier to find opinions on a given movie, the knowledge backing those opinions is never guaranteed. Even in the golden age of the salaried reviewer... 你可以先记住三件事：适合提升阅读、写作、表达、文化理解和文案能力。；它来自 Open Culture，不是随机生成的话题。；先看摘要和来源，再决定是否打开原文继续读。。 先用这条内容建立基本认识，再挑一个能马上尝试的小行动，例如试一个工具、写一段总结或查一个关键词。 适合做阅读笔记、写作素材、表达训练和文化话题积累。 文学",
-      "searchTextEn": "What The Odyssey’s Awkward Editing Reveals About Christopher Nolan’s Artistic Ambition Everyone’s a critic, especially on the internet. Though it’s never been easier to find opinions on a given movie, the knowledge backing those opinions is never guaranteed. Even in the golden age of the salaried reviewer... Reading and expression Useful for reading, writing, communication, culture, and copywriting. Useful for reading, writing, communication, culture, and copywriting. For vocational college readers, use it as practical context for new developments in this field. [On-site guide] Everyone’s a critic, especially on the internet. Though it’s never been easier to find opinions on a given movie, the knowledge backing those opinions is never guaranteed. Even in the golden age of the salaried reviewer... First remember: Useful for reading, writing, communication, culture, and copywriting.; It comes from Open Culture, not from an empty topic shell.; Read the summary and source before opening the original.. Use this as a starting point, then try one small action: test a tool, write a summary, or search one keyword. Good for reading notes, writing material, communication practice, and culture topics. literature",
-      "visual": {
-        "imageUrl": "/visuals/literature.svg",
-        "altZh": "文学频道动态视觉图",
-        "altEn": "Literature animated visual"
-      },
-      "highlight": false
-    },
-    {
       "id": "fallback-ai-agent-tools",
       "channel": "ai",
       "type": "news",
@@ -2432,7 +2432,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://news.mit.edu/topic/artificial-intelligence2",
-      "publishedAt": "2026-12-20T06:19:38.855Z",
+      "publishedAt": "2026-12-21T07:16:26.751Z",
       "dateLabel": "published",
       "tags": [
         "Agent",
@@ -2513,7 +2513,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://lithub.com/",
-      "publishedAt": "2026-12-20T06:19:38.855Z",
+      "publishedAt": "2026-12-21T07:16:26.751Z",
       "dateLabel": "published",
       "tags": [
         "文学批评",
@@ -2594,7 +2594,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sleep+metabolic+mental+health",
-      "publishedAt": "2026-12-20T06:19:38.855Z",
+      "publishedAt": "2026-12-21T07:16:26.751Z",
       "dateLabel": "published",
       "tags": [
         "睡眠",
@@ -2675,7 +2675,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-12-20T06:19:38.855Z",
+      "publishedAt": "2026-12-21T07:16:26.751Z",
       "dateLabel": "published",
       "tags": [
         "AI入门",
@@ -2756,7 +2756,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-12-20T06:19:38.855Z",
+      "publishedAt": "2026-12-21T07:16:26.751Z",
       "dateLabel": "published",
       "tags": [
         "健康科普",
