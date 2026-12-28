@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T07:15:11.143Z",
+  "generatedAt": "2026-12-28T08:06:22.595Z",
   "status": "live",
   "notices": [
     "医学健康内容仅供学习研究，不替代专业医疗建议。",
     "自动摘要用于快速筛选，请以原文链接为准。",
     "期刊全文受版权保护；本站仅整理公开题录、摘要线索与原始访问入口。",
-    "部分来源暂时不可用，已保留可展示内容。失败来源：PubMed Sleep Health: 429 Too Many Requests；PubMed Exercise Cognition: 429 Too Many Requests"
+    "部分来源暂时不可用，已保留可展示内容。失败来源：WHO Health Topics: 404 Not Found；PubMed Sleep Health: 429 Too Many Requests；PubMed Exercise Cognition: 429 Too Many Requests"
   ],
   "languages": [
     "zh",
@@ -104,7 +104,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205412/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -185,7 +185,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205411/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -266,7 +266,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205410/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -347,7 +347,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205409/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -428,7 +428,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205408/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -509,7 +509,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205407/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -590,7 +590,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205406/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -671,7 +671,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205405/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -752,7 +752,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205404/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -833,7 +833,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205403/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -914,7 +914,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205402/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -995,7 +995,7 @@
       "fetchMethod": "PubMed API",
       "foundAt": "PubMed / Lancet (London, England)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205401/",
-      "publishedAt": "2026-12-27T07:15:11.104Z",
+      "publishedAt": "2026-12-28T08:06:22.294Z",
       "dateLabel": "collected",
       "tags": [
         "柳叶刀",
@@ -2429,7 +2429,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://news.mit.edu/topic/artificial-intelligence2",
-      "publishedAt": "2026-12-27T07:15:11.142Z",
+      "publishedAt": "2026-12-28T08:06:22.594Z",
       "dateLabel": "published",
       "tags": [
         "Agent",
@@ -2510,7 +2510,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://lithub.com/",
-      "publishedAt": "2026-12-27T07:15:11.142Z",
+      "publishedAt": "2026-12-28T08:06:22.594Z",
       "dateLabel": "published",
       "tags": [
         "文学批评",
@@ -2591,7 +2591,7 @@
       "fetchMethod": "Fallback seed",
       "foundAt": "Local fallback list",
       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sleep+metabolic+mental+health",
-      "publishedAt": "2026-12-27T07:15:11.142Z",
+      "publishedAt": "2026-12-28T08:06:22.594Z",
       "dateLabel": "published",
       "tags": [
         "睡眠",
@@ -2672,7 +2672,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-12-27T07:15:11.142Z",
+      "publishedAt": "2026-12-28T08:06:22.594Z",
       "dateLabel": "published",
       "tags": [
         "AI入门",
@@ -2753,7 +2753,7 @@
       "fetchMethod": "Curated public video fallback",
       "foundAt": "TED-Ed public video channel",
       "url": "https://www.youtube.com/@TEDEd/videos",
-      "publishedAt": "2026-12-27T07:15:11.142Z",
+      "publishedAt": "2026-12-28T08:06:22.594Z",
       "dateLabel": "published",
       "tags": [
         "健康科普",
